@@ -1,0 +1,29 @@
+[0.025s] Invoking command in '/home/jerry/ws01_plumbing/build/cpp05_names': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jerry/ws01_plumbing/install/py04_param:/home/jerry/ws01_plumbing/install/py03_action:/home/jerry/ws01_plumbing/install/py02_service:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble /usr/bin/cmake --build /home/jerry/ws01_plumbing/build/cpp05_names -- -j4 -l4
+[0.119s] [ 50%] [32mBuilding CXX object CMakeFiles/demo01_names.dir/src/demo01_names.cpp.o[0m
+[4.289s] [100%] [32m[1mLinking CXX executable demo01_names[0m
+[4.453s] [100%] Built target demo01_names
+[4.481s] Invoked command in '/home/jerry/ws01_plumbing/build/cpp05_names' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jerry/ws01_plumbing/install/py04_param:/home/jerry/ws01_plumbing/install/py03_action:/home/jerry/ws01_plumbing/install/py02_service:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble /usr/bin/cmake --build /home/jerry/ws01_plumbing/build/cpp05_names -- -j4 -l4
+[4.499s] Invoking command in '/home/jerry/ws01_plumbing/build/cpp05_names': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jerry/ws01_plumbing/install/py04_param:/home/jerry/ws01_plumbing/install/py03_action:/home/jerry/ws01_plumbing/install/py02_service:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble /usr/bin/cmake --install /home/jerry/ws01_plumbing/build/cpp05_names
+[4.512s] -- Install configuration: ""
+[4.512s] -- Installing: /home/jerry/ws01_plumbing/install/cpp05_names/lib/cpp05_names/demo01_names
+[4.512s] -- Set runtime path of "/home/jerry/ws01_plumbing/install/cpp05_names/lib/cpp05_names/demo01_names" to ""
+[4.513s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp05_names/share/cpp05_names/launch
+[4.513s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp05_names/share/cpp05_names/launch/demo02_names_launch.xml
+[4.513s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp05_names/share/cpp05_names/launch/demo03_names_launch.yaml
+[4.513s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp05_names/share/cpp05_names/launch/demo01_names_launch.py
+[4.513s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp05_names/share/ament_index/resource_index/package_run_dependencies/cpp05_names
+[4.513s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp05_names/share/ament_index/resource_index/parent_prefix_path/cpp05_names
+[4.514s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp05_names/share/cpp05_names/environment/ament_prefix_path.sh
+[4.514s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp05_names/share/cpp05_names/environment/ament_prefix_path.dsv
+[4.514s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp05_names/share/cpp05_names/environment/path.sh
+[4.515s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp05_names/share/cpp05_names/environment/path.dsv
+[4.515s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp05_names/share/cpp05_names/local_setup.bash
+[4.515s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp05_names/share/cpp05_names/local_setup.sh
+[4.515s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp05_names/share/cpp05_names/local_setup.zsh
+[4.516s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp05_names/share/cpp05_names/local_setup.dsv
+[4.516s] -- Installing: /home/jerry/ws01_plumbing/install/cpp05_names/share/cpp05_names/package.dsv
+[4.516s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp05_names/share/ament_index/resource_index/packages/cpp05_names
+[4.517s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp05_names/share/cpp05_names/cmake/cpp05_namesConfig.cmake
+[4.517s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp05_names/share/cpp05_names/cmake/cpp05_namesConfig-version.cmake
+[4.518s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp05_names/share/cpp05_names/package.xml
+[4.520s] Invoked command in '/home/jerry/ws01_plumbing/build/cpp05_names' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jerry/ws01_plumbing/install/py04_param:/home/jerry/ws01_plumbing/install/py03_action:/home/jerry/ws01_plumbing/install/py02_service:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble /usr/bin/cmake --install /home/jerry/ws01_plumbing/build/cpp05_names

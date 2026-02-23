@@ -1,0 +1,24 @@
+[0.804s] Invoking command in '/home/jerry/ws01_plumbing/src/py01_topic': CMAKE_PREFIX_PATH=/home/jerry/ws01_plumbing/install/base_interfaces_demo:/home/jerry/ws01_plumbing/install/cpp01_topic PYTHONPATH=/home/jerry/ws01_plumbing/build/py01_topic/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jerry/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/py01_topic build --build-base /home/jerry/ws01_plumbing/build/py01_topic/build install --record /home/jerry/ws01_plumbing/build/py01_topic/install.log --single-version-externally-managed install_data
+[1.097s] running egg_info
+[1.099s] writing ../../build/py01_topic/py01_topic.egg-info/PKG-INFO
+[1.099s] writing dependency_links to ../../build/py01_topic/py01_topic.egg-info/dependency_links.txt
+[1.100s] writing entry points to ../../build/py01_topic/py01_topic.egg-info/entry_points.txt
+[1.100s] writing requirements to ../../build/py01_topic/py01_topic.egg-info/requires.txt
+[1.100s] writing top-level names to ../../build/py01_topic/py01_topic.egg-info/top_level.txt
+[1.103s] reading manifest file '../../build/py01_topic/py01_topic.egg-info/SOURCES.txt'
+[1.104s] writing manifest file '../../build/py01_topic/py01_topic.egg-info/SOURCES.txt'
+[1.104s] running build
+[1.104s] running build_py
+[1.105s] copying py01_topic/demo01_talker_str_py.py -> /home/jerry/ws01_plumbing/build/py01_topic/build/lib/py01_topic
+[1.106s] running install
+[1.106s] running install_lib
+[1.106s] copying /home/jerry/ws01_plumbing/build/py01_topic/build/lib/py01_topic/demo01_talker_str_py.py -> /home/jerry/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages/py01_topic
+[1.110s] byte-compiling /home/jerry/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages/py01_topic/demo01_talker_str_py.py to demo01_talker_str_py.cpython-310.pyc
+[1.110s] running install_data
+[1.110s] running install_egg_info
+[1.111s] removing '/home/jerry/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages/py01_topic-0.0.0-py3.10.egg-info' (and everything under it)
+[1.115s] Copying ../../build/py01_topic/py01_topic.egg-info to /home/jerry/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages/py01_topic-0.0.0-py3.10.egg-info
+[1.115s] running install_scripts
+[1.139s] Installing demo01_talker_str_py script to /home/jerry/ws01_plumbing/install/py01_topic/lib/py01_topic
+[1.140s] writing list of installed files to '/home/jerry/ws01_plumbing/build/py01_topic/install.log'
+[1.179s] Invoked command in '/home/jerry/ws01_plumbing/src/py01_topic' returned '0': CMAKE_PREFIX_PATH=/home/jerry/ws01_plumbing/install/base_interfaces_demo:/home/jerry/ws01_plumbing/install/cpp01_topic PYTHONPATH=/home/jerry/ws01_plumbing/build/py01_topic/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jerry/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/py01_topic build --build-base /home/jerry/ws01_plumbing/build/py01_topic/build install --record /home/jerry/ws01_plumbing/build/py01_topic/install.log --single-version-externally-managed install_data

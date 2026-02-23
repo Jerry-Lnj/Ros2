@@ -1,0 +1,37 @@
+[0.912s] Invoking command in '/home/jerry/ws01_plumbing/src/py06_time': PYTHONPATH=/home/jerry/ws01_plumbing/src/build/py06_time/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jerry/ws01_plumbing/src/install/py06_time/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/py06_time build --build-base /home/jerry/ws01_plumbing/src/build/py06_time/build install --record /home/jerry/ws01_plumbing/src/build/py06_time/install.log --single-version-externally-managed install_data
+[1.242s] running egg_info
+[1.245s] creating ../build/py06_time/py06_time.egg-info
+[1.246s] writing ../build/py06_time/py06_time.egg-info/PKG-INFO
+[1.246s] writing dependency_links to ../build/py06_time/py06_time.egg-info/dependency_links.txt
+[1.246s] writing entry points to ../build/py06_time/py06_time.egg-info/entry_points.txt
+[1.246s] writing requirements to ../build/py06_time/py06_time.egg-info/requires.txt
+[1.246s] writing top-level names to ../build/py06_time/py06_time.egg-info/top_level.txt
+[1.246s] writing manifest file '../build/py06_time/py06_time.egg-info/SOURCES.txt'
+[1.249s] reading manifest file '../build/py06_time/py06_time.egg-info/SOURCES.txt'
+[1.250s] writing manifest file '../build/py06_time/py06_time.egg-info/SOURCES.txt'
+[1.250s] running build
+[1.250s] running build_py
+[1.250s] creating /home/jerry/ws01_plumbing/src/build/py06_time/build
+[1.250s] creating /home/jerry/ws01_plumbing/src/build/py06_time/build/lib
+[1.250s] creating /home/jerry/ws01_plumbing/src/build/py06_time/build/lib/py06_time
+[1.251s] copying py06_time/__init__.py -> /home/jerry/ws01_plumbing/src/build/py06_time/build/lib/py06_time
+[1.252s] copying py06_time/demo01_time_py.py -> /home/jerry/ws01_plumbing/src/build/py06_time/build/lib/py06_time
+[1.252s] running install
+[1.252s] running install_lib
+[1.256s] creating /home/jerry/ws01_plumbing/src/install/py06_time/lib/python3.10/site-packages/py06_time
+[1.256s] copying /home/jerry/ws01_plumbing/src/build/py06_time/build/lib/py06_time/__init__.py -> /home/jerry/ws01_plumbing/src/install/py06_time/lib/python3.10/site-packages/py06_time
+[1.256s] copying /home/jerry/ws01_plumbing/src/build/py06_time/build/lib/py06_time/demo01_time_py.py -> /home/jerry/ws01_plumbing/src/install/py06_time/lib/python3.10/site-packages/py06_time
+[1.256s] byte-compiling /home/jerry/ws01_plumbing/src/install/py06_time/lib/python3.10/site-packages/py06_time/__init__.py to __init__.cpython-310.pyc
+[1.261s] byte-compiling /home/jerry/ws01_plumbing/src/install/py06_time/lib/python3.10/site-packages/py06_time/demo01_time_py.py to demo01_time_py.cpython-310.pyc
+[1.261s] running install_data
+[1.261s] creating /home/jerry/ws01_plumbing/src/install/py06_time/share/ament_index
+[1.261s] creating /home/jerry/ws01_plumbing/src/install/py06_time/share/ament_index/resource_index
+[1.261s] creating /home/jerry/ws01_plumbing/src/install/py06_time/share/ament_index/resource_index/packages
+[1.261s] copying resource/py06_time -> /home/jerry/ws01_plumbing/src/install/py06_time/share/ament_index/resource_index/packages
+[1.261s] copying package.xml -> /home/jerry/ws01_plumbing/src/install/py06_time/share/py06_time
+[1.261s] running install_egg_info
+[1.264s] Copying ../build/py06_time/py06_time.egg-info to /home/jerry/ws01_plumbing/src/install/py06_time/lib/python3.10/site-packages/py06_time-0.0.0-py3.10.egg-info
+[1.264s] running install_scripts
+[1.294s] Installing demo01_time_py script to /home/jerry/ws01_plumbing/src/install/py06_time/lib/py06_time
+[1.294s] writing list of installed files to '/home/jerry/ws01_plumbing/src/build/py06_time/install.log'
+[1.315s] Invoked command in '/home/jerry/ws01_plumbing/src/py06_time' returned '0': PYTHONPATH=/home/jerry/ws01_plumbing/src/build/py06_time/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jerry/ws01_plumbing/src/install/py06_time/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/py06_time build --build-base /home/jerry/ws01_plumbing/src/build/py06_time/build install --record /home/jerry/ws01_plumbing/src/build/py06_time/install.log --single-version-externally-managed install_data

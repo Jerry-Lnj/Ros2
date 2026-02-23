@@ -1,0 +1,62 @@
+[0.051s] Invoking command in '/home/jerry/ws01_plumbing/build/cpp02_service': CMAKE_PREFIX_PATH=/home/jerry/ws01_plumbing/install/base_interfaces_demo:/home/jerry/ws01_plumbing/install/cpp01_topic:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble /usr/bin/cmake /home/jerry/ws01_plumbing/src/cpp02_service -DCMAKE_INSTALL_PREFIX=/home/jerry/ws01_plumbing/install/cpp02_service
+[0.307s] -- The C compiler identification is GNU 11.4.0
+[0.469s] -- The CXX compiler identification is GNU 11.4.0
+[0.498s] -- Detecting C compiler ABI info
+[0.696s] -- Detecting C compiler ABI info - done
+[0.718s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.721s] -- Detecting C compile features
+[0.725s] -- Detecting C compile features - done
+[0.737s] -- Detecting CXX compiler ABI info
+[0.909s] -- Detecting CXX compiler ABI info - done
+[0.926s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.930s] -- Detecting CXX compile features
+[0.931s] -- Detecting CXX compile features - done
+[0.940s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.303s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.556s] -- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)
+[1.704s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.710s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.723s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.748s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.774s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.924s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.934s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[2.279s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[2.322s] -- Found FastRTPS: /opt/ros/humble/include  
+[2.402s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.434s] -- Looking for pthread.h
+[2.617s] -- Looking for pthread.h - found
+[2.617s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[2.857s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[2.857s] -- Found Threads: TRUE  
+[3.050s] -- Found base_interfaces_demo: 0.0.0 (/home/jerry/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake)
+[3.085s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[3.279s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[3.289s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/jerry/ws01_plumbing/src/cpp02_service/include>
+[3.290s] -- Configured cppcheck exclude dirs and/or files: 
+[3.290s] -- Added test 'lint_cmake' to check CMake code style
+[3.291s] -- Added test 'uncrustify' to check C / C++ code style
+[3.291s] -- Configured uncrustify additional arguments: 
+[3.291s] -- Added test 'xmllint' to check XML markup files
+[3.298s] -- Configuring done
+[3.320s] -- Generating done
+[3.328s] -- Build files have been written to: /home/jerry/ws01_plumbing/build/cpp02_service
+[3.352s] Invoked command in '/home/jerry/ws01_plumbing/build/cpp02_service' returned '0': CMAKE_PREFIX_PATH=/home/jerry/ws01_plumbing/install/base_interfaces_demo:/home/jerry/ws01_plumbing/install/cpp01_topic:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble /usr/bin/cmake /home/jerry/ws01_plumbing/src/cpp02_service -DCMAKE_INSTALL_PREFIX=/home/jerry/ws01_plumbing/install/cpp02_service
+[3.353s] Invoking command in '/home/jerry/ws01_plumbing/build/cpp02_service': CMAKE_PREFIX_PATH=/home/jerry/ws01_plumbing/install/base_interfaces_demo:/home/jerry/ws01_plumbing/install/cpp01_topic:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble /usr/bin/cmake --build /home/jerry/ws01_plumbing/build/cpp02_service -- -j4 -l4
+[3.494s] [ 25%] [32mBuilding CXX object CMakeFiles/demo01_server.dir/src/demo01_server.cpp.o[0m
+[3.494s] [ 50%] [32mBuilding CXX object CMakeFiles/demo02_client.dir/src/demo02_client.cpp.o[0m
+[3.912s] [01m[K/home/jerry/ws01_plumbing/src/cpp02_service/src/demo01_server.cpp:13:10:[m[K [01;31m[Kfatal error: [m[Kstd_msgs/msg/string.hpp: No such file or directory
+[3.913s]    13 | #include [01;31m[K"std_msgs/msg/string.hpp"[m[K
+[3.914s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.914s] compilation terminated.
+[3.914s] gmake[2]: *** [CMakeFiles/demo01_server.dir/build.make:76: CMakeFiles/demo01_server.dir/src/demo01_server.cpp.o] Error 1
+[3.917s] gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/demo01_server.dir/all] Error 2
+[3.917s] gmake[1]: *** Waiting for unfinished jobs....
+[3.930s] [01m[K/home/jerry/ws01_plumbing/src/cpp02_service/src/demo02_client.cpp:13:10:[m[K [01;31m[Kfatal error: [m[Kstd_msgs/msg/string.hpp: No such file or directory
+[3.930s]    13 | #include [01;31m[K"std_msgs/msg/string.hpp"[m[K
+[3.930s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.930s] compilation terminated.
+[3.934s] gmake[2]: *** [CMakeFiles/demo02_client.dir/build.make:76: CMakeFiles/demo02_client.dir/src/demo02_client.cpp.o] Error 1
+[3.936s] gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/demo02_client.dir/all] Error 2
+[3.937s] gmake: *** [Makefile:146: all] Error 2
+[3.939s] Invoked command in '/home/jerry/ws01_plumbing/build/cpp02_service' returned '2': CMAKE_PREFIX_PATH=/home/jerry/ws01_plumbing/install/base_interfaces_demo:/home/jerry/ws01_plumbing/install/cpp01_topic:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble /usr/bin/cmake --build /home/jerry/ws01_plumbing/build/cpp02_service -- -j4 -l4

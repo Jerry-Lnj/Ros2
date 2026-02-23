@@ -1,0 +1,28 @@
+[0.025s] Invoking command in '/home/jerry/ws01_plumbing/build/cpp04_param': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jerry/ws01_plumbing/install/py04_param:/home/jerry/ws01_plumbing/install/py03_action:/home/jerry/ws01_plumbing/install/py02_service:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble /usr/bin/cmake --build /home/jerry/ws01_plumbing/build/cpp04_param -- -j4 -l4
+[0.083s] [ 50%] Built target demo01_param_server
+[0.083s] [ 66%] Built target demo00_param
+[0.102s] [35m[1mConsolidate compiler generated dependencies of target demo02_param_client[0m
+[0.118s] [ 83%] [32mBuilding CXX object CMakeFiles/demo02_param_client.dir/src/demo02_param_client.cpp.o[0m
+[4.518s] [01m[K/home/jerry/ws01_plumbing/src/cpp04_param/src/demo02_param_client.cpp:[m[K In member function ‘[01m[Kvoid ParamClient::get_param()[m[K’:
+[4.518s] [01m[K/home/jerry/ws01_plumbing/src/cpp04_param/src/demo02_param_client.cpp:56:38:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krclcpp::SyncParametersClient::get_parameters()[m[K’
+[4.518s]    56 |         [01;31m[Kparam_client_->get_parameters()[m[K;
+[4.518s]       |         [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+[4.519s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:159[m[K,
+[4.519s]                  from [01m[K/home/jerry/ws01_plumbing/src/cpp04_param/src/demo02_param_client.cpp:16[m[K:
+[4.519s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/parameter_client.hpp:386:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class RepT, class RatioT> std::vector<rclcpp::Parameter> rclcpp::SyncParametersClient::get_parameters(const std::vector<std::__cxx11::basic_string<char> >&, std::chrono::duration<_Rep1, _Period1>)[m[K’
+[4.519s]   386 |   [01;36m[Kget_parameters[m[K(
+[4.519s]       |   [01;36m[K^~~~~~~~~~~~~~[m[K
+[4.519s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/parameter_client.hpp:386:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[4.521s] [01m[K/home/jerry/ws01_plumbing/src/cpp04_param/src/demo02_param_client.cpp:56:38:[m[K [01;36m[Knote: [m[K  candidate expects 2 arguments, 0 provided
+[4.522s]    56 |         [01;36m[Kparam_client_->get_parameters()[m[K;
+[4.522s]       |         [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+[4.522s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:159[m[K,
+[4.522s]                  from [01m[K/home/jerry/ws01_plumbing/src/cpp04_param/src/demo02_param_client.cpp:16[m[K:
+[4.522s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/parameter_client.hpp:584:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<rclcpp::Parameter> rclcpp::SyncParametersClient::get_parameters(const std::vector<std::__cxx11::basic_string<char> >&, std::chrono::nanoseconds)[m[K’
+[4.522s]   584 |   [01;36m[Kget_parameters[m[K(
+[4.522s]       |   [01;36m[K^~~~~~~~~~~~~~[m[K
+[4.522s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/parameter_client.hpp:584:3:[m[K [01;36m[Knote: [m[K  candidate expects 2 arguments, 0 provided
+[5.504s] gmake[2]: *** [CMakeFiles/demo02_param_client.dir/build.make:76: CMakeFiles/demo02_param_client.dir/src/demo02_param_client.cpp.o] Error 1
+[5.504s] gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/demo02_param_client.dir/all] Error 2
+[5.511s] gmake: *** [Makefile:146: all] Error 2
+[5.513s] Invoked command in '/home/jerry/ws01_plumbing/build/cpp04_param' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jerry/ws01_plumbing/install/py04_param:/home/jerry/ws01_plumbing/install/py03_action:/home/jerry/ws01_plumbing/install/py02_service:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble /usr/bin/cmake --build /home/jerry/ws01_plumbing/build/cpp04_param -- -j4 -l4

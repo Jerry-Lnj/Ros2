@@ -1,0 +1,6 @@
+[01m[K/home/jerry/ws01_plumbing/src/cpp01_topic/src/demo01_talker_str.cpp:45:5:[m[K [01;31m[Kerror: [m[K‘[01m[Krclcpp[m[K’ does not name a type
+   45 |     [01;31m[Krclcpp[m[K:TimerBase::Sharedprt timer_;
+      |     [01;31m[K^~~~~~[m[K
+gmake[2]: *** [CMakeFiles/demo01_talker_str.dir/build.make:76: CMakeFiles/demo01_talker_str.dir/src/demo01_talker_str.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/demo01_talker_str.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

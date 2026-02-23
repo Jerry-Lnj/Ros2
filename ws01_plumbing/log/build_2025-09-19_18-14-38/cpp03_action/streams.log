@@ -1,0 +1,15 @@
+[0.055s] Invoking command in '/home/jerry/ws01_plumbing/build/cpp03_action': CMAKE_PREFIX_PATH=/home/jerry/ws01_plumbing/install/base_interfaces_demo:/home/jerry/ws01_plumbing/install/cpp03_action:/home/jerry/ws01_plumbing/install/cpp02_service:/home/jerry/ws01_plumbing/install/cpp01_topic:/home/jerry/ws01_plumbing/install/py02_service:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble /usr/bin/cmake --build /home/jerry/ws01_plumbing/build/cpp03_action -- -j4 -l4
+[0.239s] [35m[1mConsolidate compiler generated dependencies of target demo02_action_client[0m
+[0.282s] [ 50%] Built target demo01_action_server
+[0.303s] [ 75%] [32mBuilding CXX object CMakeFiles/demo02_action_client.dir/src/demo02_action_client.cpp.o[0m
+[6.211s] [01m[K/home/jerry/ws01_plumbing/src/cpp03_action/src/demo02_action_client.cpp:[m[K In member function ‘[01m[Kvoid ProgressActionClient::send_goal(int)[m[K’:
+[6.211s] [01m[K/home/jerry/ws01_plumbing/src/cpp03_action/src/demo02_action_client.cpp:44:13:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[Kreturn[m[K’
+[6.212s]    44 |             [01;31m[Kreturn[m[K;
+[6.212s]       |             [01;31m[K^~~~~~[m[K
+[6.214s] [01m[K/home/jerry/ws01_plumbing/src/cpp03_action/src/demo02_action_client.cpp:40:24:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Knum[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[6.214s]    40 |     void send_goal([01;35m[Kint num[m[K){
+[6.214s]       |                    [01;35m[K~~~~^~~[m[K
+[7.628s] gmake[2]: *** [CMakeFiles/demo02_action_client.dir/build.make:76: CMakeFiles/demo02_action_client.dir/src/demo02_action_client.cpp.o] Error 1
+[7.629s] gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/demo02_action_client.dir/all] Error 2
+[7.629s] gmake: *** [Makefile:146: all] Error 2
+[7.634s] Invoked command in '/home/jerry/ws01_plumbing/build/cpp03_action' returned '2': CMAKE_PREFIX_PATH=/home/jerry/ws01_plumbing/install/base_interfaces_demo:/home/jerry/ws01_plumbing/install/cpp03_action:/home/jerry/ws01_plumbing/install/cpp02_service:/home/jerry/ws01_plumbing/install/cpp01_topic:/home/jerry/ws01_plumbing/install/py02_service:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble /usr/bin/cmake --build /home/jerry/ws01_plumbing/build/cpp03_action -- -j4 -l4

@@ -1,0 +1,19 @@
+[01m[K/home/jerry/ws01_plumbing/src/cpp03_action/src/demo01_action_server.cpp:[m[K In member function ‘[01m[Kvoid ProgressActionServer::execute(std::shared_ptr<rclcpp_action::ServerGoalHandle<base_interfaces_demo::action::Progress> >)[m[K’:
+[01m[K/home/jerry/ws01_plumbing/src/cpp03_action/src/demo01_action_server.cpp:88:36:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krclcpp_action::ServerGoalHandle<base_interfaces_demo::action::Progress>::publish_feedback()[m[K’
+   88 |       [01;31m[Kint num = goal_handle->get_goal[m[K()->num;
+      |       [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp_action/rclcpp_action/server.hpp:35[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp_action/rclcpp_action/create_server.hpp:29[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp_action/rclcpp_action/rclcpp_action.hpp:39[m[K,
+                 from [01m[K/home/jerry/ws01_plumbing/src/cpp03_action/src/demo01_action_server.cpp:23[m[K:
+[01m[K/opt/ros/humble/include/rclcpp_action/rclcpp_action/server_goal_handle.hpp:149:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kvoid rclcpp_action::ServerGoalHandle<ActionT>::publish_feedback(std::shared_ptr<typename ActionT::Feedback>) [with ActionT = base_interfaces_demo::action::Progress; typename ActionT::Feedback = base_interfaces_demo::action::Progress_Feedback_<std::allocator<void> >][m[K’
+  149 |   [01;36m[Kpublish_feedback[m[K(std::shared_ptr<typename ActionT::Feedback> feedback_msg)
+      |   [01;36m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp_action/rclcpp_action/server_goal_handle.hpp:149:3:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 0 provided
+[01m[K/home/jerry/ws01_plumbing/src/cpp03_action/src/demo01_action_server.cpp:[m[K In member function ‘[01m[Kvoid ProgressActionServer::handle_accepted(std::shared_ptr<rclcpp_action::ServerGoalHandle<base_interfaces_demo::action::Progress> >)[m[K’:
+[01m[K/home/jerry/ws01_plumbing/src/cpp03_action/src/demo01_action_server.cpp:94:80:[m[K [01;31m[Kerror: [m[K‘[01m[Kstd::_Bind_helper<false, void (ProgressActionServer::*)(std::shared_ptr<rclcpp_action::ServerGoalHandle<base_interfaces_demo::action::Progress> >), ProgressActionServer*, std::shared_ptr<rclcpp_action::ServerGoalHandle<base_interfaces_demo::action::Progress> >&>::type[m[K’ has no member named ‘[01m[Kdetach[m[K’
+   94 |         sum += i;
+      |                                                                                [01;31m[K^[m[K     
+gmake[2]: *** [CMakeFiles/demo01_action_server.dir/build.make:76: CMakeFiles/demo01_action_server.dir/src/demo01_action_server.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/demo01_action_server.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -1,0 +1,22 @@
+[01m[K/home/jerry/ws01_plumbing/src/cpp01_topic/src/demo03_talker_stu.cpp:[m[K In function ‘[01m[Kint main(int, const char**)[m[K’:
+[01m[K/home/jerry/ws01_plumbing/src/cpp01_topic/src/demo03_talker_stu.cpp:29:48:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[Krclcpp[m[K’
+   29 |     rclcpp::spin(std::make_shared<TalkerStu>())
+      |                                                [01;31m[K^[m[K
+      |                                                [32m[K;[m[K
+   30 |     // 5.资源释放。
+   31 |     [32m[Krclcpp[m[K::shutdown();
+      |     [32m[K~~~~~~[m[K                                      
+[01m[K/home/jerry/ws01_plumbing/src/cpp01_topic/src/demo04_listener_stu.cpp:[m[K In function ‘[01m[Kint main(int, const char**)[m[K’:
+[01m[K/home/jerry/ws01_plumbing/src/cpp01_topic/src/demo04_listener_stu.cpp:29:50:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[Krclcpp[m[K’
+   29 |     rclcpp::spin(std::make_shared<ListenerStu>())
+      |                                                  [01;31m[K^[m[K
+      |                                                  [32m[K;[m[K
+   30 |     // 5.资源释放。
+   31 |     [32m[Krclcpp[m[K::shutdown();
+      |     [32m[K~~~~~~[m[K                                        
+gmake[2]: *** [CMakeFiles/demo03_talker_stu.dir/build.make:76: CMakeFiles/demo03_talker_stu.dir/src/demo03_talker_stu.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:195: CMakeFiles/demo03_talker_stu.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+gmake[2]: *** [CMakeFiles/demo04_listener_stu.dir/build.make:76: CMakeFiles/demo04_listener_stu.dir/src/demo04_listener_stu.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:221: CMakeFiles/demo04_listener_stu.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

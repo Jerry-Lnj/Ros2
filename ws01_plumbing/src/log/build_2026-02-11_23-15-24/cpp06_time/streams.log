@@ -1,0 +1,68 @@
+[0.030s] Invoking command in '/home/jerry/ws01_plumbing/src/build/cpp06_time': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/jerry/ws01_plumbing/src/cpp06_time -DCMAKE_INSTALL_PREFIX=/home/jerry/ws01_plumbing/src/install/cpp06_time
+[0.299s] -- The C compiler identification is GNU 11.4.0
+[0.511s] -- The CXX compiler identification is GNU 11.4.0
+[0.538s] -- Detecting C compiler ABI info
+[0.702s] -- Detecting C compiler ABI info - done
+[0.718s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.719s] -- Detecting C compile features
+[0.726s] -- Detecting C compile features - done
+[0.734s] -- Detecting CXX compiler ABI info
+[0.949s] -- Detecting CXX compiler ABI info - done
+[0.962s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.964s] -- Detecting CXX compile features
+[0.967s] -- Detecting CXX compile features - done
+[0.977s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.261s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.525s] -- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)
+[1.666s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.681s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.712s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.750s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.797s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.936s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.954s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[2.192s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[2.236s] -- Found FastRTPS: /opt/ros/humble/include  
+[2.330s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.389s] -- Looking for pthread.h
+[2.675s] -- Looking for pthread.h - found
+[2.675s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[2.882s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[2.883s] -- Found Threads: TRUE  
+[3.046s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[3.201s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[3.201s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/jerry/ws01_plumbing/src/cpp06_time/include>
+[3.201s] -- Configured cppcheck exclude dirs and/or files: 
+[3.203s] -- Added test 'lint_cmake' to check CMake code style
+[3.205s] -- Added test 'uncrustify' to check C / C++ code style
+[3.205s] -- Configured uncrustify additional arguments: 
+[3.211s] -- Added test 'xmllint' to check XML markup files
+[3.213s] -- Configuring done
+[3.221s] -- Generating done
+[3.227s] -- Build files have been written to: /home/jerry/ws01_plumbing/src/build/cpp06_time
+[3.246s] Invoked command in '/home/jerry/ws01_plumbing/src/build/cpp06_time' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/jerry/ws01_plumbing/src/cpp06_time -DCMAKE_INSTALL_PREFIX=/home/jerry/ws01_plumbing/src/install/cpp06_time
+[3.254s] Invoking command in '/home/jerry/ws01_plumbing/src/build/cpp06_time': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/jerry/ws01_plumbing/src/build/cpp06_time -- -j4 -l4
+[3.356s] [ 50%] [32mBuilding CXX object CMakeFiles/demo01_time.dir/src/demo01_time.cpp.o[0m
+[8.389s] [100%] [32m[1mLinking CXX executable demo01_time[0m
+[8.669s] [100%] Built target demo01_time
+[8.698s] Invoked command in '/home/jerry/ws01_plumbing/src/build/cpp06_time' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/jerry/ws01_plumbing/src/build/cpp06_time -- -j4 -l4
+[8.719s] Invoking command in '/home/jerry/ws01_plumbing/src/build/cpp06_time': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/jerry/ws01_plumbing/src/build/cpp06_time
+[8.730s] -- Install configuration: ""
+[8.730s] -- Installing: /home/jerry/ws01_plumbing/src/install/cpp06_time/lib/cpp06_time/demo01_time
+[8.730s] -- Set runtime path of "/home/jerry/ws01_plumbing/src/install/cpp06_time/lib/cpp06_time/demo01_time" to ""
+[8.732s] -- Installing: /home/jerry/ws01_plumbing/src/install/cpp06_time/share/ament_index/resource_index/package_run_dependencies/cpp06_time
+[8.732s] -- Installing: /home/jerry/ws01_plumbing/src/install/cpp06_time/share/ament_index/resource_index/parent_prefix_path/cpp06_time
+[8.732s] -- Installing: /home/jerry/ws01_plumbing/src/install/cpp06_time/share/cpp06_time/environment/ament_prefix_path.sh
+[8.732s] -- Installing: /home/jerry/ws01_plumbing/src/install/cpp06_time/share/cpp06_time/environment/ament_prefix_path.dsv
+[8.733s] -- Installing: /home/jerry/ws01_plumbing/src/install/cpp06_time/share/cpp06_time/environment/path.sh
+[8.733s] -- Installing: /home/jerry/ws01_plumbing/src/install/cpp06_time/share/cpp06_time/environment/path.dsv
+[8.733s] -- Installing: /home/jerry/ws01_plumbing/src/install/cpp06_time/share/cpp06_time/local_setup.bash
+[8.735s] -- Installing: /home/jerry/ws01_plumbing/src/install/cpp06_time/share/cpp06_time/local_setup.sh
+[8.735s] -- Installing: /home/jerry/ws01_plumbing/src/install/cpp06_time/share/cpp06_time/local_setup.zsh
+[8.735s] -- Installing: /home/jerry/ws01_plumbing/src/install/cpp06_time/share/cpp06_time/local_setup.dsv
+[8.735s] -- Installing: /home/jerry/ws01_plumbing/src/install/cpp06_time/share/cpp06_time/package.dsv
+[8.735s] -- Installing: /home/jerry/ws01_plumbing/src/install/cpp06_time/share/ament_index/resource_index/packages/cpp06_time
+[8.735s] -- Installing: /home/jerry/ws01_plumbing/src/install/cpp06_time/share/cpp06_time/cmake/cpp06_timeConfig.cmake
+[8.735s] -- Installing: /home/jerry/ws01_plumbing/src/install/cpp06_time/share/cpp06_time/cmake/cpp06_timeConfig-version.cmake
+[8.735s] -- Installing: /home/jerry/ws01_plumbing/src/install/cpp06_time/share/cpp06_time/package.xml
+[8.740s] Invoked command in '/home/jerry/ws01_plumbing/src/build/cpp06_time' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/jerry/ws01_plumbing/src/build/cpp06_time

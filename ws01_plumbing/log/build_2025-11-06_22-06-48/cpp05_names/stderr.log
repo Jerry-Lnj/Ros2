@@ -1,0 +1,10 @@
+[01m[K/home/jerry/ws01_plumbing/src/cpp05_names/src/demo01_names.cpp:23:47:[m[K [01;31m[Kerror: [m[K‘[01m[KSharedPrt[m[K’ in ‘[01m[Kclass rclcpp::Publisher<std_msgs::msg::String_<std::allocator<void> > >[m[K’ does not name a type
+   23 |     rclcpp::Publisher<std_msgs::msg::String>::[01;31m[KSharedPrt[m[K pub_;
+      |                                               [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/jerry/ws01_plumbing/src/cpp05_names/src/demo01_names.cpp:[m[K In constructor ‘[01m[KMyNode::MyNode()[m[K’:
+[01m[K/home/jerry/ws01_plumbing/src/cpp05_names/src/demo01_names.cpp:19:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kpub_[m[K’ was not declared in this scope
+   19 |         [01;31m[Kpub_[m[K = this->create_publisher<std_msgs::msg::String>("/shi", 10);
+      |         [01;31m[K^~~~[m[K
+gmake[2]: *** [CMakeFiles/demo01_names.dir/build.make:76: CMakeFiles/demo01_names.dir/src/demo01_names.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/demo01_names.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

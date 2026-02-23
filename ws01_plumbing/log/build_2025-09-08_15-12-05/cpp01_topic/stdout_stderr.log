@@ -1,0 +1,23 @@
+[ 25%] Built target demo01_talker_str
+[ 37%] [32mBuilding CXX object CMakeFiles/demo04_listener_stu.dir/src/demo04_listener_stu.cpp.o[0m
+[01m[K/home/jerry/ws01_plumbing/src/cpp01_topic/src/demo04_listener_stu.cpp:15:41:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[Kclass[m[K’
+   15 | using base_interfaces_demo::msg::Student
+      |                                         [01;31m[K^[m[K
+      |                                         [32m[K;[m[K
+   16 | // 3.自定义节点类；
+   17 | [32m[Kclass[m[K ListenerStu: public rclcpp::Node{
+      | [32m[K~~~~~[m[K                                    
+[01m[K/home/jerry/ws01_plumbing/src/cpp01_topic/src/demo04_listener_stu.cpp:28:36:[m[K [01;31m[Kerror: [m[K‘[01m[KSharedPrt[m[K’ in ‘[01m[Kclass rclcpp::Subscription<base_interfaces_demo::msg::Student_<std::allocator<void> > >[m[K’ does not name a type
+   28 |     rclcpp::Subscription<Student>::[01;31m[KSharedPrt[m[K subscription_;
+      |                                    [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/jerry/ws01_plumbing/src/cpp01_topic/src/demo04_listener_stu.cpp:[m[K In constructor ‘[01m[KListenerStu::ListenerStu()[m[K’:
+[01m[K/home/jerry/ws01_plumbing/src/cpp01_topic/src/demo04_listener_stu.cpp:21:9:[m[K [01;31m[Kerror: [m[K‘[01m[Ksubscription_[m[K’ was not declared in this scope; did you mean ‘[01m[Krmw_subscription_t[m[K’?
+   21 |         [01;31m[Ksubscription_[m[K = this->create_subscription<Student>("chatter_stu",10,std.bind(&ListenerStu::do_cb, this,std::placeholders::_1));
+      |         [01;31m[K^~~~~~~~~~~~~[m[K
+      |         [32m[Krmw_subscription_t[m[K
+[01m[K/home/jerry/ws01_plumbing/src/cpp01_topic/src/demo04_listener_stu.cpp:21:80:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K.[m[K’ token
+   21 |         subscription_ = this->create_subscription<Student>("chatter_stu",10,std[01;31m[K.[m[Kbind(&ListenerStu::do_cb, this,std::placeholders::_1));
+      |                                                                                [01;31m[K^[m[K
+gmake[2]: *** [CMakeFiles/demo04_listener_stu.dir/build.make:76: CMakeFiles/demo04_listener_stu.dir/src/demo04_listener_stu.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:221: CMakeFiles/demo04_listener_stu.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

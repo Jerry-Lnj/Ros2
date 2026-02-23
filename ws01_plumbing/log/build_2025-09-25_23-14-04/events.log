@@ -1,0 +1,107 @@
+[0.000000] (-) TimerEvent: {}
+[0.016089] (-) JobUnselected: {'identifier': 'base_interfaces_demo'}
+[0.016491] (-) JobUnselected: {'identifier': 'cpp01_topic'}
+[0.016810] (-) JobUnselected: {'identifier': 'cpp02_service'}
+[0.017014] (-) JobUnselected: {'identifier': 'cpp03_action'}
+[0.017144] (-) JobUnselected: {'identifier': 'py01_topic'}
+[0.017262] (-) JobUnselected: {'identifier': 'py02_service'}
+[0.017295] (-) JobUnselected: {'identifier': 'py03_action'}
+[0.017317] (-) JobUnselected: {'identifier': 'py04_param'}
+[0.017380] (cpp04_param) JobQueued: {'identifier': 'cpp04_param', 'dependencies': OrderedDict()}
+[0.017456] (cpp04_param) JobStarted: {'identifier': 'cpp04_param'}
+[0.039635] (cpp04_param) JobProgress: {'identifier': 'cpp04_param', 'progress': 'cmake'}
+[0.062482] (cpp04_param) JobProgress: {'identifier': 'cpp04_param', 'progress': 'build'}
+[0.065219] (cpp04_param) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/jerry/ws01_plumbing/build/cpp04_param', '--', '-j4', '-l4'], 'cwd': '/home/jerry/ws01_plumbing/build/cpp04_param', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:en'), ('USER', 'jerry'), ('LC_TIME', 'en_US.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/jerry/ws01_plumbing/install/base_interfaces_demo/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/jerry'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.103.1'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'en_US.UTF-8'), ('MANAGERPID', '2534'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '2680'), ('BUNDLED_DEBUGPY_PATH', '/home/jerry/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/libs/debugpy'), ('IM_CONFIG_CHECK_ENV', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3430'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/jerry/ws01_plumbing/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'jerry'), ('JOURNAL_STREAM', '8:14571'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'jerry'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/jerry/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/scripts/noConfigScripts'), ('SESSION_MANAGER', 'local/jerry-VirtualBox:@/tmp/.ICE-unix/2654,unix/jerry-VirtualBox:/tmp/.ICE-unix/2654'), ('INVOCATION_ID', '0400fce1dd03440ab70ea3fe247e2c13'), ('PAPERSIZE', 'letter'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_US.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/jerry/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-14a205a3fdfb5e59.txt'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('PYTHONSTARTUP', '/home/jerry/.config/Code/User/workspaceStorage/17dd4307c5cb3da0b7505e2f2d6fb0ba/ms-python.python/pythonrc.py'), ('LC_TELEPHONE', 'en_US.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.YBGAD3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/jerry/ws01_plumbing/install/py04_param:/home/jerry/ws01_plumbing/install/py03_action:/home/jerry/ws01_plumbing/install/py02_service:/home/jerry/ws01_plumbing/install/py01_topic:/home/jerry/ws01_plumbing/install/cpp04_param:/home/jerry/ws01_plumbing/install/cpp03_action:/home/jerry/ws01_plumbing/install/cpp02_service:/home/jerry/ws01_plumbing/install/cpp01_topic:/home/jerry/ws01_plumbing/install/base_interfaces_demo:/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_US.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_US.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'en_US.UTF-8'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/jerry/ws01_plumbing/build/cpp04_param'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CLUTTER_IM_MODULE', 'fcitx'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/jerry/ws01_plumbing/install/py04_param/lib/python3.10/site-packages:/home/jerry/ws01_plumbing/install/py03_action/lib/python3.10/site-packages:/home/jerry/ws01_plumbing/install/py02_service/lib/python3.10/site-packages:/home/jerry/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages:/home/jerry/ws01_plumbing/install/base_interfaces_demo/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_US.UTF-8'), ('LC_PAPER', 'en_US.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/jerry/ws01_plumbing/install/cpp04_param:/home/jerry/ws01_plumbing/install/cpp03_action:/home/jerry/ws01_plumbing/install/cpp02_service:/home/jerry/ws01_plumbing/install/cpp01_topic:/home/jerry/ws01_plumbing/install/base_interfaces_demo:/home/jerry/ws01_plumbing/install/py04_param:/home/jerry/ws01_plumbing/install/py03_action:/home/jerry/ws01_plumbing/install/py02_service:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble')]), 'shell': False}
+[0.101859] (-) TimerEvent: {}
+[0.211251] (-) TimerEvent: {}
+[0.274692] (cpp04_param) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target demo02_param_client\x1b[0m\n'}
+[0.306648] (cpp04_param) StdoutLine: {'line': b'[ 33%] Built target demo01_param_server\n'}
+[0.313414] (cpp04_param) StdoutLine: {'line': b'[ 66%] Built target demo00_param\n'}
+[0.313614] (-) TimerEvent: {}
+[0.338448] (cpp04_param) StdoutLine: {'line': b'[ 83%] \x1b[32mBuilding CXX object CMakeFiles/demo02_param_client.dir/src/demo02_param_client.cpp.o\x1b[0m\n'}
+[0.419787] (-) TimerEvent: {}
+[0.525218] (-) TimerEvent: {}
+[0.632645] (-) TimerEvent: {}
+[0.738972] (-) TimerEvent: {}
+[0.845002] (-) TimerEvent: {}
+[0.952793] (-) TimerEvent: {}
+[1.062957] (-) TimerEvent: {}
+[1.172962] (-) TimerEvent: {}
+[1.282622] (-) TimerEvent: {}
+[1.392823] (-) TimerEvent: {}
+[1.511036] (-) TimerEvent: {}
+[1.614582] (-) TimerEvent: {}
+[1.717917] (-) TimerEvent: {}
+[1.823865] (-) TimerEvent: {}
+[1.935786] (-) TimerEvent: {}
+[2.037398] (-) TimerEvent: {}
+[2.146031] (-) TimerEvent: {}
+[2.247992] (-) TimerEvent: {}
+[2.350010] (-) TimerEvent: {}
+[2.454456] (-) TimerEvent: {}
+[2.565042] (-) TimerEvent: {}
+[2.666009] (-) TimerEvent: {}
+[2.774589] (-) TimerEvent: {}
+[2.884884] (-) TimerEvent: {}
+[2.985828] (-) TimerEvent: {}
+[3.088681] (-) TimerEvent: {}
+[3.194716] (-) TimerEvent: {}
+[3.310894] (-) TimerEvent: {}
+[3.424483] (-) TimerEvent: {}
+[3.531683] (-) TimerEvent: {}
+[3.655769] (-) TimerEvent: {}
+[3.759575] (-) TimerEvent: {}
+[3.875936] (-) TimerEvent: {}
+[3.986325] (-) TimerEvent: {}
+[4.107929] (-) TimerEvent: {}
+[4.212888] (-) TimerEvent: {}
+[4.315591] (-) TimerEvent: {}
+[4.420337] (-) TimerEvent: {}
+[4.525694] (-) TimerEvent: {}
+[4.626116] (-) TimerEvent: {}
+[4.735836] (-) TimerEvent: {}
+[4.839206] (-) TimerEvent: {}
+[4.942944] (-) TimerEvent: {}
+[5.045485] (-) TimerEvent: {}
+[5.145910] (-) TimerEvent: {}
+[5.250597] (-) TimerEvent: {}
+[5.352167] (-) TimerEvent: {}
+[5.455494] (-) TimerEvent: {}
+[5.557213] (-) TimerEvent: {}
+[5.667123] (-) TimerEvent: {}
+[5.770689] (-) TimerEvent: {}
+[5.871579] (-) TimerEvent: {}
+[5.979748] (-) TimerEvent: {}
+[6.086143] (-) TimerEvent: {}
+[6.174202] (cpp04_param) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable demo02_param_client\x1b[0m\n'}
+[6.186992] (-) TimerEvent: {}
+[6.297705] (-) TimerEvent: {}
+[6.393444] (cpp04_param) StdoutLine: {'line': b'[100%] Built target demo02_param_client\n'}
+[6.399761] (-) TimerEvent: {}
+[6.427792] (cpp04_param) CommandEnded: {'returncode': 0}
+[6.429989] (cpp04_param) JobProgress: {'identifier': 'cpp04_param', 'progress': 'install'}
+[6.469359] (cpp04_param) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/jerry/ws01_plumbing/build/cpp04_param'], 'cwd': '/home/jerry/ws01_plumbing/build/cpp04_param', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:en'), ('USER', 'jerry'), ('LC_TIME', 'en_US.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/jerry/ws01_plumbing/install/base_interfaces_demo/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/jerry'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.103.1'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'en_US.UTF-8'), ('MANAGERPID', '2534'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '2680'), ('BUNDLED_DEBUGPY_PATH', '/home/jerry/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/libs/debugpy'), ('IM_CONFIG_CHECK_ENV', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3430'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/jerry/ws01_plumbing/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'jerry'), ('JOURNAL_STREAM', '8:14571'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'jerry'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/jerry/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/scripts/noConfigScripts'), ('SESSION_MANAGER', 'local/jerry-VirtualBox:@/tmp/.ICE-unix/2654,unix/jerry-VirtualBox:/tmp/.ICE-unix/2654'), ('INVOCATION_ID', '0400fce1dd03440ab70ea3fe247e2c13'), ('PAPERSIZE', 'letter'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_US.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/jerry/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-14a205a3fdfb5e59.txt'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('PYTHONSTARTUP', '/home/jerry/.config/Code/User/workspaceStorage/17dd4307c5cb3da0b7505e2f2d6fb0ba/ms-python.python/pythonrc.py'), ('LC_TELEPHONE', 'en_US.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.YBGAD3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/jerry/ws01_plumbing/install/py04_param:/home/jerry/ws01_plumbing/install/py03_action:/home/jerry/ws01_plumbing/install/py02_service:/home/jerry/ws01_plumbing/install/py01_topic:/home/jerry/ws01_plumbing/install/cpp04_param:/home/jerry/ws01_plumbing/install/cpp03_action:/home/jerry/ws01_plumbing/install/cpp02_service:/home/jerry/ws01_plumbing/install/cpp01_topic:/home/jerry/ws01_plumbing/install/base_interfaces_demo:/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_US.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_US.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'en_US.UTF-8'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/jerry/ws01_plumbing/build/cpp04_param'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CLUTTER_IM_MODULE', 'fcitx'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/jerry/ws01_plumbing/install/py04_param/lib/python3.10/site-packages:/home/jerry/ws01_plumbing/install/py03_action/lib/python3.10/site-packages:/home/jerry/ws01_plumbing/install/py02_service/lib/python3.10/site-packages:/home/jerry/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages:/home/jerry/ws01_plumbing/install/base_interfaces_demo/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_US.UTF-8'), ('LC_PAPER', 'en_US.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/jerry/ws01_plumbing/install/cpp04_param:/home/jerry/ws01_plumbing/install/cpp03_action:/home/jerry/ws01_plumbing/install/cpp02_service:/home/jerry/ws01_plumbing/install/cpp01_topic:/home/jerry/ws01_plumbing/install/base_interfaces_demo:/home/jerry/ws01_plumbing/install/py04_param:/home/jerry/ws01_plumbing/install/py03_action:/home/jerry/ws01_plumbing/install/py02_service:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble')]), 'shell': False}
+[6.475975] (cpp04_param) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[6.476651] (cpp04_param) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/ws01_plumbing/install/cpp04_param/lib/cpp04_param/demo00_param\n'}
+[6.477514] (cpp04_param) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/ws01_plumbing/install/cpp04_param/lib/cpp04_param/demo01_param_server\n'}
+[6.479889] (cpp04_param) StdoutLine: {'line': b'-- Installing: /home/jerry/ws01_plumbing/install/cpp04_param/lib/cpp04_param/demo02_param_client\n'}
+[6.480089] (cpp04_param) StdoutLine: {'line': b'-- Set runtime path of "/home/jerry/ws01_plumbing/install/cpp04_param/lib/cpp04_param/demo02_param_client" to ""\n'}
+[6.480287] (cpp04_param) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/ws01_plumbing/install/cpp04_param/share/ament_index/resource_index/package_run_dependencies/cpp04_param\n'}
+[6.480556] (cpp04_param) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/ws01_plumbing/install/cpp04_param/share/ament_index/resource_index/parent_prefix_path/cpp04_param\n'}
+[6.480819] (cpp04_param) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/ws01_plumbing/install/cpp04_param/share/cpp04_param/environment/ament_prefix_path.sh\n'}
+[6.481059] (cpp04_param) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/ws01_plumbing/install/cpp04_param/share/cpp04_param/environment/ament_prefix_path.dsv\n'}
+[6.481295] (cpp04_param) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/ws01_plumbing/install/cpp04_param/share/cpp04_param/environment/path.sh\n'}
+[6.481526] (cpp04_param) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/ws01_plumbing/install/cpp04_param/share/cpp04_param/environment/path.dsv\n'}
+[6.481759] (cpp04_param) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/ws01_plumbing/install/cpp04_param/share/cpp04_param/local_setup.bash\n'}
+[6.481991] (cpp04_param) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/ws01_plumbing/install/cpp04_param/share/cpp04_param/local_setup.sh\n'}
+[6.482227] (cpp04_param) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/ws01_plumbing/install/cpp04_param/share/cpp04_param/local_setup.zsh\n'}
+[6.482462] (cpp04_param) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/ws01_plumbing/install/cpp04_param/share/cpp04_param/local_setup.dsv\n'}
+[6.482692] (cpp04_param) StdoutLine: {'line': b'-- Installing: /home/jerry/ws01_plumbing/install/cpp04_param/share/cpp04_param/package.dsv\n'}
+[6.483160] (cpp04_param) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/ws01_plumbing/install/cpp04_param/share/ament_index/resource_index/packages/cpp04_param\n'}
+[6.483412] (cpp04_param) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/ws01_plumbing/install/cpp04_param/share/cpp04_param/cmake/cpp04_paramConfig.cmake\n'}
+[6.483617] (cpp04_param) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/ws01_plumbing/install/cpp04_param/share/cpp04_param/cmake/cpp04_paramConfig-version.cmake\n'}
+[6.483855] (cpp04_param) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/ws01_plumbing/install/cpp04_param/share/cpp04_param/package.xml\n'}
+[6.495342] (cpp04_param) CommandEnded: {'returncode': 0}
+[6.506869] (-) TimerEvent: {}
+[6.553065] (cpp04_param) JobEnded: {'identifier': 'cpp04_param', 'rc': 0}
+[6.554179] (-) EventReactorShutdown: {}

@@ -1,0 +1,25 @@
+[01m[K/home/jerry/ws01_plumbing/src/cpp05_names/src/demo01_names.cpp:23:33:[m[K [01;31m[Kerror: [m[K‘[01m[KString[m[K’ is not a member of ‘[01m[Kstd_msgs[m[K’; did you mean ‘[01m[Kstd_msgs::msg::String[m[K’?
+   23 |     rclcpp::Publisher<std_msgs::[01;31m[KString[m[K>::SharedPrt pub_;
+      |                                 [01;31m[K^~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/std_msgs/std_msgs/msg/string.hpp:7[m[K,
+                 from [01m[K/home/jerry/ws01_plumbing/src/cpp05_names/src/demo01_names.cpp:13[m[K:
+[01m[K/opt/ros/humble/include/std_msgs/std_msgs/msg/detail/string__struct.hpp:122:7:[m[K [01;36m[Knote: [m[K‘[01m[Kstd_msgs::msg::String[m[K’ declared here
+  122 | using [01;36m[KString[m[K =
+      |       [01;36m[K^~~~~~[m[K
+[01m[K/home/jerry/ws01_plumbing/src/cpp05_names/src/demo01_names.cpp:23:39:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   23 |     rclcpp::Publisher<std_msgs::String[01;31m[K>[m[K::SharedPrt pub_;
+      |                                       [01;31m[K^[m[K
+[01m[K/home/jerry/ws01_plumbing/src/cpp05_names/src/demo01_names.cpp:23:42:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+   23 |     rclcpp::Publisher<std_msgs::String>::[01;31m[KSharedPrt[m[K pub_;
+      |                                          [01;31m[K^~~~~~~~~[m[K
+      |                                                   [32m[K;[m[K
+[01m[K/home/jerry/ws01_plumbing/src/cpp05_names/src/demo01_names.cpp:23:52:[m[K [01;31m[Kerror: [m[K‘[01m[Kpub_[m[K’ does not name a type
+   23 |     rclcpp::Publisher<std_msgs::String>::SharedPrt [01;31m[Kpub_[m[K;
+      |                                                    [01;31m[K^~~~[m[K
+[01m[K/home/jerry/ws01_plumbing/src/cpp05_names/src/demo01_names.cpp:[m[K In constructor ‘[01m[KMyNode::MyNode()[m[K’:
+[01m[K/home/jerry/ws01_plumbing/src/cpp05_names/src/demo01_names.cpp:19:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kpub_[m[K’ was not declared in this scope
+   19 |         [01;31m[Kpub_[m[K = this->create_publisher<std_msgs::msg::String>("/shi", 10);
+      |         [01;31m[K^~~~[m[K
+gmake[2]: *** [CMakeFiles/demo01_names.dir/build.make:76: CMakeFiles/demo01_names.dir/src/demo01_names.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/demo01_names.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

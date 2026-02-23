@@ -1,0 +1,4 @@
+Invoking command in '/home/jerry/ws01_plumbing/src/build/cpp06_time': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/jerry/ws01_plumbing/src/build/cpp06_time -- -j4 -l4
+Invoked command in '/home/jerry/ws01_plumbing/src/build/cpp06_time' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/jerry/ws01_plumbing/src/build/cpp06_time -- -j4 -l4
+Invoking command in '/home/jerry/ws01_plumbing/src/build/cpp06_time': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/jerry/ws01_plumbing/src/build/cpp06_time
+Invoked command in '/home/jerry/ws01_plumbing/src/build/cpp06_time' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/jerry/ws01_plumbing/src/build/cpp06_time

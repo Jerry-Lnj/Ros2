@@ -1,0 +1,30 @@
+[0.058s] Invoking command in '/home/jerry/ws01_plumbing/build/cpp04_param': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jerry/ws01_plumbing/install/py04_param:/home/jerry/ws01_plumbing/install/py03_action:/home/jerry/ws01_plumbing/install/py02_service:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble /usr/bin/cmake --build /home/jerry/ws01_plumbing/build/cpp04_param -- -j4 -l4
+[0.195s] [35m[1mConsolidate compiler generated dependencies of target demo02_param_client[0m
+[0.252s] [ 33%] Built target demo01_param_server
+[0.253s] [ 66%] Built target demo00_param
+[0.273s] [ 83%] [32mBuilding CXX object CMakeFiles/demo02_param_client.dir/src/demo02_param_client.cpp.o[0m
+[6.113s] [100%] [32m[1mLinking CXX executable demo02_param_client[0m
+[6.607s] [100%] Built target demo02_param_client
+[6.640s] Invoked command in '/home/jerry/ws01_plumbing/build/cpp04_param' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jerry/ws01_plumbing/install/py04_param:/home/jerry/ws01_plumbing/install/py03_action:/home/jerry/ws01_plumbing/install/py02_service:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble /usr/bin/cmake --build /home/jerry/ws01_plumbing/build/cpp04_param -- -j4 -l4
+[6.662s] Invoking command in '/home/jerry/ws01_plumbing/build/cpp04_param': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jerry/ws01_plumbing/install/py04_param:/home/jerry/ws01_plumbing/install/py03_action:/home/jerry/ws01_plumbing/install/py02_service:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble /usr/bin/cmake --install /home/jerry/ws01_plumbing/build/cpp04_param
+[6.698s] -- Install configuration: ""
+[6.702s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp04_param/lib/cpp04_param/demo00_param
+[6.705s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp04_param/lib/cpp04_param/demo01_param_server
+[6.707s] -- Installing: /home/jerry/ws01_plumbing/install/cpp04_param/lib/cpp04_param/demo02_param_client
+[6.711s] -- Set runtime path of "/home/jerry/ws01_plumbing/install/cpp04_param/lib/cpp04_param/demo02_param_client" to ""
+[6.711s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp04_param/share/ament_index/resource_index/package_run_dependencies/cpp04_param
+[6.711s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp04_param/share/ament_index/resource_index/parent_prefix_path/cpp04_param
+[6.711s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp04_param/share/cpp04_param/environment/ament_prefix_path.sh
+[6.712s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp04_param/share/cpp04_param/environment/ament_prefix_path.dsv
+[6.712s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp04_param/share/cpp04_param/environment/path.sh
+[6.712s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp04_param/share/cpp04_param/environment/path.dsv
+[6.712s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp04_param/share/cpp04_param/local_setup.bash
+[6.712s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp04_param/share/cpp04_param/local_setup.sh
+[6.713s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp04_param/share/cpp04_param/local_setup.zsh
+[6.714s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp04_param/share/cpp04_param/local_setup.dsv
+[6.714s] -- Installing: /home/jerry/ws01_plumbing/install/cpp04_param/share/cpp04_param/package.dsv
+[6.714s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp04_param/share/ament_index/resource_index/packages/cpp04_param
+[6.714s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp04_param/share/cpp04_param/cmake/cpp04_paramConfig.cmake
+[6.714s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp04_param/share/cpp04_param/cmake/cpp04_paramConfig-version.cmake
+[6.714s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp04_param/share/cpp04_param/package.xml
+[6.724s] Invoked command in '/home/jerry/ws01_plumbing/build/cpp04_param' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jerry/ws01_plumbing/install/py04_param:/home/jerry/ws01_plumbing/install/py03_action:/home/jerry/ws01_plumbing/install/py02_service:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble /usr/bin/cmake --install /home/jerry/ws01_plumbing/build/cpp04_param

@@ -1,0 +1,13 @@
+[0.045s] Invoking command in '/home/jerry/ws01_plumbing/build/cpp02_service': CMAKE_PREFIX_PATH=/home/jerry/ws01_plumbing/install/base_interfaces_demo:/home/jerry/ws01_plumbing/install/cpp02_service:/home/jerry/ws01_plumbing/install/cpp01_topic:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble /usr/bin/cmake --build /home/jerry/ws01_plumbing/build/cpp02_service -- -j4 -l4
+[0.146s] [35m[1mConsolidate compiler generated dependencies of target demo02_client[0m
+[0.171s] [ 50%] Built target demo01_server
+[0.182s] [ 75%] [32mBuilding CXX object CMakeFiles/demo02_client.dir/src/demo02_client.cpp.o[0m
+[4.136s] [01m[K/home/jerry/ws01_plumbing/src/cpp02_service/src/demo02_client.cpp:[m[K In member function ‘[01m[Kbool AddIntClient::connect_server()[m[K’:
+[4.137s] [01m[K/home/jerry/ws01_plumbing/src/cpp02_service/src/demo02_client.cpp:46:24:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing element_type = class rclcpp::Client<base_interfaces_demo::srv::AddInts>[m[K’ {aka ‘[01m[Kclass rclcpp::Client<base_interfaces_demo::srv::AddInts>[m[K’} has no member named ‘[01m[Kwait_for_server[m[K’; did you mean ‘[01m[Kwait_for_service[m[K’?
+[4.137s]    46 |         while(client_->[01;31m[Kwait_for_server[m[K(2s))  // 循环以1s为超时时间连接服务器，知道连接到服务器才退出循环
+[4.137s]       |                        [01;31m[K^~~~~~~~~~~~~~~[m[K
+[4.137s]       |                        [32m[Kwait_for_service[m[K
+[5.072s] gmake[2]: *** [CMakeFiles/demo02_client.dir/build.make:76: CMakeFiles/demo02_client.dir/src/demo02_client.cpp.o] Error 1
+[5.073s] gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/demo02_client.dir/all] Error 2
+[5.074s] gmake: *** [Makefile:146: all] Error 2
+[5.077s] Invoked command in '/home/jerry/ws01_plumbing/build/cpp02_service' returned '2': CMAKE_PREFIX_PATH=/home/jerry/ws01_plumbing/install/base_interfaces_demo:/home/jerry/ws01_plumbing/install/cpp02_service:/home/jerry/ws01_plumbing/install/cpp01_topic:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble /usr/bin/cmake --build /home/jerry/ws01_plumbing/build/cpp02_service -- -j4 -l4

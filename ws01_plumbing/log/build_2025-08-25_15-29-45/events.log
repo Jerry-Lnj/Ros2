@@ -1,0 +1,133 @@
+[0.000000] (-) TimerEvent: {}
+[0.000904] (-) JobUnselected: {'identifier': 'base_interfaces_demo'}
+[0.000944] (-) JobUnselected: {'identifier': 'py01_topic'}
+[0.000968] (cpp01_topic) JobQueued: {'identifier': 'cpp01_topic', 'dependencies': OrderedDict([('base_interfaces_demo', '/home/jerry/ws01_plumbing/install/base_interfaces_demo')])}
+[0.000994] (cpp01_topic) JobStarted: {'identifier': 'cpp01_topic'}
+[0.033054] (cpp01_topic) JobProgress: {'identifier': 'cpp01_topic', 'progress': 'cmake'}
+[0.037044] (cpp01_topic) JobProgress: {'identifier': 'cpp01_topic', 'progress': 'build'}
+[0.037215] (cpp01_topic) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/jerry/ws01_plumbing/build/cpp01_topic', '--', '-j4', '-l4'], 'cwd': '/home/jerry/ws01_plumbing/build/cpp01_topic', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:en'), ('USER', 'jerry'), ('LC_TIME', 'en_US.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/jerry'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.103.1'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'en_US.UTF-8'), ('MANAGERPID', '2524'), ('SYSTEMD_EXEC_PID', '2672'), ('IM_CONFIG_CHECK_ENV', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3456'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'jerry'), ('JOURNAL_STREAM', '8:12832'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'jerry'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/jerry-VirtualBox:@/tmp/.ICE-unix/2645,unix/jerry-VirtualBox:/tmp/.ICE-unix/2645'), ('INVOCATION_ID', 'afb078934bb541f1a976b2b63f2bb039'), ('PAPERSIZE', 'letter'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_US.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'en_US.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.RTLSB3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/jerry/ws01_plumbing/install/base_interfaces_demo:/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_US.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_US.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'en_US.UTF-8'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/jerry/ws01_plumbing/build/cpp01_topic'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CLUTTER_IM_MODULE', 'fcitx'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_US.UTF-8'), ('LC_PAPER', 'en_US.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/jerry/ws01_plumbing/install/base_interfaces_demo:/opt/ros/humble')]), 'shell': False}
+[0.099577] (-) TimerEvent: {}
+[0.183494] (cpp01_topic) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.200032] (-) TimerEvent: {}
+[0.311967] (-) TimerEvent: {}
+[0.415203] (-) TimerEvent: {}
+[0.433513] (cpp01_topic) StdoutLine: {'line': b'-- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.518237] (-) TimerEvent: {}
+[0.522685] (cpp01_topic) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.532530] (cpp01_topic) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.552004] (cpp01_topic) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.584355] (cpp01_topic) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.616008] (cpp01_topic) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.618244] (-) TimerEvent: {}
+[0.712800] (cpp01_topic) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.718659] (cpp01_topic) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.718872] (-) TimerEvent: {}
+[0.819694] (-) TimerEvent: {}
+[0.895457] (cpp01_topic) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.920340] (-) TimerEvent: {}
+[1.021084] (-) TimerEvent: {}
+[1.065437] (cpp01_topic) StdoutLine: {'line': b'-- Found base_interfaces_demo: 0.0.0 (/home/jerry/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake)\n'}
+[1.069306] (cpp01_topic) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[1.123524] (-) TimerEvent: {}
+[1.207332] (cpp01_topic) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[1.207943] (cpp01_topic) StdoutLine: {'line': b'-- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/jerry/ws01_plumbing/src/cpp01_topic/include>\n'}
+[1.208080] (cpp01_topic) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[1.210437] (cpp01_topic) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[1.215845] (cpp01_topic) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[1.216631] (cpp01_topic) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[1.216713] (cpp01_topic) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[1.218498] (cpp01_topic) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.224570] (-) TimerEvent: {}
+[1.264871] (cpp01_topic) StdoutLine: {'line': b'-- Generating done\n'}
+[1.291438] (cpp01_topic) StdoutLine: {'line': b'-- Build files have been written to: /home/jerry/ws01_plumbing/build/cpp01_topic\n'}
+[1.327755] (-) TimerEvent: {}
+[1.357318] (cpp01_topic) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target demo01_talker_str\x1b[0m\n'}
+[1.399932] (cpp01_topic) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/demo02_listener_str.dir/src/demo02_listener_str.cpp.o\x1b[0m\n'}
+[1.400538] (cpp01_topic) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/demo01_talker_str.dir/src/demo01_talker_str.cpp.o\x1b[0m\n'}
+[1.430607] (-) TimerEvent: {}
+[1.535803] (-) TimerEvent: {}
+[1.640244] (-) TimerEvent: {}
+[1.742570] (-) TimerEvent: {}
+[1.865042] (-) TimerEvent: {}
+[1.966253] (-) TimerEvent: {}
+[2.075911] (-) TimerEvent: {}
+[2.190637] (-) TimerEvent: {}
+[2.293993] (-) TimerEvent: {}
+[2.400677] (-) TimerEvent: {}
+[2.507277] (-) TimerEvent: {}
+[2.622052] (-) TimerEvent: {}
+[2.729625] (-) TimerEvent: {}
+[2.833516] (-) TimerEvent: {}
+[2.954023] (-) TimerEvent: {}
+[3.070210] (-) TimerEvent: {}
+[3.183296] (-) TimerEvent: {}
+[3.286161] (-) TimerEvent: {}
+[3.387576] (-) TimerEvent: {}
+[3.549223] (-) TimerEvent: {}
+[3.717824] (-) TimerEvent: {}
+[3.824083] (-) TimerEvent: {}
+[3.932292] (-) TimerEvent: {}
+[4.083007] (-) TimerEvent: {}
+[4.235776] (-) TimerEvent: {}
+[4.373031] (-) TimerEvent: {}
+[4.501858] (-) TimerEvent: {}
+[4.609183] (-) TimerEvent: {}
+[4.710112] (-) TimerEvent: {}
+[4.844192] (-) TimerEvent: {}
+[4.947040] (-) TimerEvent: {}
+[5.052048] (-) TimerEvent: {}
+[5.075872] (cpp01_topic) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jerry/ws01_plumbing/src/cpp01_topic/src/demo02_listener_str.cpp:\x1b[m\x1b[K In constructor \xe2\x80\x98\x1b[01m\x1b[KListener::Listener()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[5.076079] (cpp01_topic) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jerry/ws01_plumbing/src/cpp01_topic/src/demo02_listener_str.cpp:19:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected \xe2\x80\x98\x1b[01m\x1b[K;\x1b[m\x1b[K\xe2\x80\x99 before \xe2\x80\x98\x1b[01m\x1b[K}\x1b[m\x1b[K\xe2\x80\x99 token\n'}
+[5.076156] (cpp01_topic) StderrLine: {'line': b'   19 |     \x1b[01;31m\x1b[K}\x1b[m\x1b[K\n'}
+[5.076221] (cpp01_topic) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[5.193023] (-) TimerEvent: {}
+[5.305696] (-) TimerEvent: {}
+[5.422835] (-) TimerEvent: {}
+[5.523548] (-) TimerEvent: {}
+[5.641832] (-) TimerEvent: {}
+[5.750688] (-) TimerEvent: {}
+[5.863938] (-) TimerEvent: {}
+[5.897425] (cpp01_topic) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/demo02_listener_str.dir/build.make:76: CMakeFiles/demo02_listener_str.dir/src/demo02_listener_str.cpp.o] Error 1\n'}
+[5.906098] (cpp01_topic) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/demo02_listener_str.dir/all] Error 2\n'}
+[5.906363] (cpp01_topic) StderrLine: {'line': b'gmake[1]: *** Waiting for unfinished jobs....\n'}
+[5.975199] (-) TimerEvent: {}
+[6.078895] (-) TimerEvent: {}
+[6.192251] (-) TimerEvent: {}
+[6.298773] (-) TimerEvent: {}
+[6.467777] (-) TimerEvent: {}
+[6.571528] (-) TimerEvent: {}
+[6.680631] (-) TimerEvent: {}
+[6.783920] (-) TimerEvent: {}
+[6.928976] (-) TimerEvent: {}
+[7.040154] (-) TimerEvent: {}
+[7.147893] (-) TimerEvent: {}
+[7.256942] (-) TimerEvent: {}
+[7.370010] (-) TimerEvent: {}
+[7.471127] (-) TimerEvent: {}
+[7.581134] (-) TimerEvent: {}
+[7.688313] (-) TimerEvent: {}
+[7.807777] (-) TimerEvent: {}
+[7.913965] (-) TimerEvent: {}
+[8.022922] (-) TimerEvent: {}
+[8.124697] (-) TimerEvent: {}
+[8.233325] (-) TimerEvent: {}
+[8.349336] (-) TimerEvent: {}
+[8.451846] (-) TimerEvent: {}
+[8.553875] (-) TimerEvent: {}
+[8.655242] (-) TimerEvent: {}
+[8.767251] (-) TimerEvent: {}
+[8.869179] (-) TimerEvent: {}
+[8.975825] (cpp01_topic) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking CXX executable demo01_talker_str\x1b[0m\n'}
+[8.977131] (-) TimerEvent: {}
+[9.079770] (-) TimerEvent: {}
+[9.183892] (-) TimerEvent: {}
+[9.287468] (-) TimerEvent: {}
+[9.394701] (-) TimerEvent: {}
+[9.504962] (-) TimerEvent: {}
+[9.607929] (-) TimerEvent: {}
+[9.697130] (cpp01_topic) StdoutLine: {'line': b'[ 75%] Built target demo01_talker_str\n'}
+[9.699639] (cpp01_topic) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[9.709616] (cpp01_topic) CommandEnded: {'returncode': 2}
+[9.711710] (-) TimerEvent: {}
+[9.764868] (cpp01_topic) JobEnded: {'identifier': 'cpp01_topic', 'rc': 2}
+[9.778756] (-) EventReactorShutdown: {}

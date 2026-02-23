@@ -1,0 +1,7 @@
+[01m[K/home/jerry/ws01_plumbing/src/cpp03_action/src/demo01_action_server.cpp:[m[K In member function ‘[01m[Kvoid ProgressActionServer::handle_accepted(std::shared_ptr<rclcpp_action::ServerGoalHandle<base_interfaces_demo::action::Progress> >)[m[K’:
+[01m[K/home/jerry/ws01_plumbing/src/cpp03_action/src/demo01_action_server.cpp:113:80:[m[K [01;31m[Kerror: [m[K‘[01m[Kstd::_Bind_helper<false, void (ProgressActionServer::*)(std::shared_ptr<rclcpp_action::ServerGoalHandle<base_interfaces_demo::action::Progress> >), ProgressActionServer*, std::shared_ptr<rclcpp_action::ServerGoalHandle<base_interfaces_demo::action::Progress> >&>::type[m[K’ has no member named ‘[01m[Kdetach[m[K’
+  113 |       std::thread(std::bind(&ProgressActionServer::execute, this, goal_handle).[01;31m[Kdetach[m[K();
+      |                                                                                [01;31m[K^~~~~~[m[K
+gmake[2]: *** [CMakeFiles/demo01_action_server.dir/build.make:76: CMakeFiles/demo01_action_server.dir/src/demo01_action_server.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/demo01_action_server.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -1,0 +1,8 @@
+[01m[K/home/jerry/ws01_plumbing/src/cpp05_names/src/demo01_names.cpp:[m[K In constructor ‘[01m[KMyNode::MyNode()[m[K’:
+[01m[K/home/jerry/ws01_plumbing/src/cpp05_names/src/demo01_names.cpp:22:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kpub[m[K’ was not declared in this scope; did you mean ‘[01m[Kpub_[m[K’?
+   22 |         [01;31m[Kpub[m[K = this->create_publisher<std_msgs::msg::String>("kaihui", 10);
+      |         [01;31m[K^~~[m[K
+      |         [32m[Kpub_[m[K
+gmake[2]: *** [CMakeFiles/demo01_names.dir/build.make:76: CMakeFiles/demo01_names.dir/src/demo01_names.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/demo01_names.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -1,0 +1,22 @@
+[01m[K/home/jerry/ws01_plumbing/src/cpp04_param/src/demo02_param_client.cpp:[m[K In member function ‘[01m[Kvoid ParamClient::get_param()[m[K’:
+[01m[K/home/jerry/ws01_plumbing/src/cpp04_param/src/demo02_param_client.cpp:56:38:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krclcpp::SyncParametersClient::get_parameters()[m[K’
+   56 |         [01;31m[Kparam_client_->get_parameters()[m[K;
+      |         [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:159[m[K,
+                 from [01m[K/home/jerry/ws01_plumbing/src/cpp04_param/src/demo02_param_client.cpp:16[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/parameter_client.hpp:386:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class RepT, class RatioT> std::vector<rclcpp::Parameter> rclcpp::SyncParametersClient::get_parameters(const std::vector<std::__cxx11::basic_string<char> >&, std::chrono::duration<_Rep1, _Period1>)[m[K’
+  386 |   [01;36m[Kget_parameters[m[K(
+      |   [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/parameter_client.hpp:386:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/jerry/ws01_plumbing/src/cpp04_param/src/demo02_param_client.cpp:56:38:[m[K [01;36m[Knote: [m[K  candidate expects 2 arguments, 0 provided
+   56 |         [01;36m[Kparam_client_->get_parameters()[m[K;
+      |         [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:159[m[K,
+                 from [01m[K/home/jerry/ws01_plumbing/src/cpp04_param/src/demo02_param_client.cpp:16[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/parameter_client.hpp:584:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<rclcpp::Parameter> rclcpp::SyncParametersClient::get_parameters(const std::vector<std::__cxx11::basic_string<char> >&, std::chrono::nanoseconds)[m[K’
+  584 |   [01;36m[Kget_parameters[m[K(
+      |   [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/parameter_client.hpp:584:3:[m[K [01;36m[Knote: [m[K  candidate expects 2 arguments, 0 provided
+gmake[2]: *** [CMakeFiles/demo02_param_client.dir/build.make:76: CMakeFiles/demo02_param_client.dir/src/demo02_param_client.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/demo02_param_client.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

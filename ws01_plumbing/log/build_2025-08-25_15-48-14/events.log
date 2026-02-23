@@ -1,0 +1,182 @@
+[0.000000] (-) TimerEvent: {}
+[0.003503] (-) JobUnselected: {'identifier': 'base_interfaces_demo'}
+[0.003741] (-) JobUnselected: {'identifier': 'py01_topic'}
+[0.003851] (cpp01_topic) JobQueued: {'identifier': 'cpp01_topic', 'dependencies': OrderedDict([('base_interfaces_demo', '/home/jerry/ws01_plumbing/install/base_interfaces_demo')])}
+[0.004283] (cpp01_topic) JobStarted: {'identifier': 'cpp01_topic'}
+[0.021152] (cpp01_topic) JobProgress: {'identifier': 'cpp01_topic', 'progress': 'cmake'}
+[0.030152] (cpp01_topic) JobProgress: {'identifier': 'cpp01_topic', 'progress': 'build'}
+[0.030531] (cpp01_topic) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/jerry/ws01_plumbing/build/cpp01_topic', '--', '-j4', '-l4'], 'cwd': '/home/jerry/ws01_plumbing/build/cpp01_topic', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:en'), ('USER', 'jerry'), ('LC_TIME', 'en_US.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/jerry'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.103.1'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'en_US.UTF-8'), ('MANAGERPID', '2524'), ('SYSTEMD_EXEC_PID', '2672'), ('IM_CONFIG_CHECK_ENV', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3456'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/jerry/ws01_plumbing/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'jerry'), ('JOURNAL_STREAM', '8:12832'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'jerry'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/jerry-VirtualBox:@/tmp/.ICE-unix/2645,unix/jerry-VirtualBox:/tmp/.ICE-unix/2645'), ('INVOCATION_ID', 'afb078934bb541f1a976b2b63f2bb039'), ('PAPERSIZE', 'letter'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_US.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'en_US.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.RTLSB3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/jerry/ws01_plumbing/install/py01_topic:/home/jerry/ws01_plumbing/install/cpp01_topic:/home/jerry/ws01_plumbing/install/base_interfaces_demo:/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_US.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_US.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'en_US.UTF-8'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/jerry/ws01_plumbing/build/cpp01_topic'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CLUTTER_IM_MODULE', 'fcitx'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/jerry/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_US.UTF-8'), ('LC_PAPER', 'en_US.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/jerry/ws01_plumbing/install/base_interfaces_demo:/home/jerry/ws01_plumbing/install/cpp01_topic:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble')]), 'shell': False}
+[0.099695] (-) TimerEvent: {}
+[0.160698] (cpp01_topic) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target demo02_listener_str\x1b[0m\n'}
+[0.196798] (cpp01_topic) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/demo02_listener_str.dir/src/demo02_listener_str.cpp.o\x1b[0m\n'}
+[0.197857] (cpp01_topic) StdoutLine: {'line': b'[ 75%] Built target demo01_talker_str\n'}
+[0.217065] (-) TimerEvent: {}
+[0.336647] (-) TimerEvent: {}
+[0.447469] (-) TimerEvent: {}
+[0.555529] (-) TimerEvent: {}
+[0.671857] (-) TimerEvent: {}
+[0.777033] (-) TimerEvent: {}
+[0.880112] (-) TimerEvent: {}
+[0.982413] (-) TimerEvent: {}
+[1.090480] (-) TimerEvent: {}
+[1.193936] (-) TimerEvent: {}
+[1.302815] (-) TimerEvent: {}
+[1.405863] (-) TimerEvent: {}
+[1.509207] (-) TimerEvent: {}
+[1.613902] (-) TimerEvent: {}
+[1.715454] (-) TimerEvent: {}
+[1.827038] (-) TimerEvent: {}
+[1.927613] (-) TimerEvent: {}
+[2.028335] (-) TimerEvent: {}
+[2.136598] (-) TimerEvent: {}
+[2.239489] (-) TimerEvent: {}
+[2.346916] (-) TimerEvent: {}
+[2.447550] (-) TimerEvent: {}
+[2.549728] (-) TimerEvent: {}
+[2.657531] (-) TimerEvent: {}
+[2.759399] (-) TimerEvent: {}
+[2.867820] (-) TimerEvent: {}
+[2.968824] (-) TimerEvent: {}
+[3.076280] (-) TimerEvent: {}
+[3.186741] (-) TimerEvent: {}
+[3.287843] (-) TimerEvent: {}
+[3.397771] (-) TimerEvent: {}
+[3.509143] (-) TimerEvent: {}
+[3.621128] (-) TimerEvent: {}
+[3.723909] (-) TimerEvent: {}
+[3.826446] (-) TimerEvent: {}
+[3.936566] (-) TimerEvent: {}
+[4.047505] (-) TimerEvent: {}
+[4.149632] (-) TimerEvent: {}
+[4.252634] (-) TimerEvent: {}
+[4.370589] (-) TimerEvent: {}
+[4.488193] (-) TimerEvent: {}
+[4.596496] (-) TimerEvent: {}
+[4.699873] (-) TimerEvent: {}
+[4.805592] (-) TimerEvent: {}
+[4.907254] (-) TimerEvent: {}
+[5.015332] (-) TimerEvent: {}
+[5.115975] (-) TimerEvent: {}
+[5.227099] (-) TimerEvent: {}
+[5.339391] (-) TimerEvent: {}
+[5.448119] (-) TimerEvent: {}
+[5.550052] (-) TimerEvent: {}
+[5.654687] (-) TimerEvent: {}
+[5.764341] (-) TimerEvent: {}
+[5.868464] (-) TimerEvent: {}
+[5.970233] (-) TimerEvent: {}
+[6.074556] (-) TimerEvent: {}
+[6.175590] (-) TimerEvent: {}
+[6.283728] (-) TimerEvent: {}
+[6.385641] (-) TimerEvent: {}
+[6.487245] (-) TimerEvent: {}
+[6.593517] (-) TimerEvent: {}
+[6.694132] (-) TimerEvent: {}
+[6.808747] (-) TimerEvent: {}
+[6.909496] (-) TimerEvent: {}
+[7.010966] (-) TimerEvent: {}
+[7.112658] (-) TimerEvent: {}
+[7.214185] (-) TimerEvent: {}
+[7.315680] (-) TimerEvent: {}
+[7.420106] (-) TimerEvent: {}
+[7.526981] (-) TimerEvent: {}
+[7.630958] (-) TimerEvent: {}
+[7.738193] (-) TimerEvent: {}
+[7.842226] (-) TimerEvent: {}
+[7.951864] (-) TimerEvent: {}
+[8.061877] (-) TimerEvent: {}
+[8.173455] (-) TimerEvent: {}
+[8.279777] (-) TimerEvent: {}
+[8.382534] (-) TimerEvent: {}
+[8.483068] (-) TimerEvent: {}
+[8.587488] (-) TimerEvent: {}
+[8.689132] (-) TimerEvent: {}
+[8.793432] (-) TimerEvent: {}
+[8.895558] (-) TimerEvent: {}
+[8.998607] (-) TimerEvent: {}
+[9.100843] (-) TimerEvent: {}
+[9.202408] (-) TimerEvent: {}
+[9.304647] (-) TimerEvent: {}
+[9.409231] (-) TimerEvent: {}
+[9.511089] (-) TimerEvent: {}
+[9.617122] (-) TimerEvent: {}
+[9.729851] (-) TimerEvent: {}
+[9.843431] (-) TimerEvent: {}
+[9.948466] (-) TimerEvent: {}
+[10.051474] (-) TimerEvent: {}
+[10.155550] (-) TimerEvent: {}
+[10.309481] (-) TimerEvent: {}
+[10.431789] (-) TimerEvent: {}
+[10.532750] (-) TimerEvent: {}
+[10.634986] (-) TimerEvent: {}
+[10.736933] (-) TimerEvent: {}
+[10.871649] (-) TimerEvent: {}
+[10.993631] (-) TimerEvent: {}
+[11.126715] (-) TimerEvent: {}
+[11.278601] (-) TimerEvent: {}
+[11.403441] (-) TimerEvent: {}
+[11.521682] (-) TimerEvent: {}
+[11.672010] (-) TimerEvent: {}
+[11.822157] (-) TimerEvent: {}
+[11.926832] (-) TimerEvent: {}
+[12.042977] (-) TimerEvent: {}
+[12.190421] (-) TimerEvent: {}
+[12.327189] (-) TimerEvent: {}
+[12.428159] (-) TimerEvent: {}
+[12.538991] (-) TimerEvent: {}
+[12.696744] (-) TimerEvent: {}
+[12.801684] (-) TimerEvent: {}
+[12.987548] (-) TimerEvent: {}
+[13.095525] (-) TimerEvent: {}
+[13.196709] (-) TimerEvent: {}
+[13.302528] (-) TimerEvent: {}
+[13.407576] (-) TimerEvent: {}
+[13.521820] (-) TimerEvent: {}
+[13.668968] (-) TimerEvent: {}
+[13.801797] (-) TimerEvent: {}
+[13.910524] (-) TimerEvent: {}
+[14.013325] (-) TimerEvent: {}
+[14.118640] (-) TimerEvent: {}
+[14.230893] (-) TimerEvent: {}
+[14.362548] (-) TimerEvent: {}
+[14.476348] (-) TimerEvent: {}
+[14.578634] (-) TimerEvent: {}
+[14.707944] (-) TimerEvent: {}
+[14.884763] (-) TimerEvent: {}
+[14.992039] (-) TimerEvent: {}
+[15.097523] (-) TimerEvent: {}
+[15.202026] (-) TimerEvent: {}
+[15.292355] (cpp01_topic) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable demo02_listener_str\x1b[0m\n'}
+[15.304367] (-) TimerEvent: {}
+[15.469441] (-) TimerEvent: {}
+[15.576805] (-) TimerEvent: {}
+[15.677693] (-) TimerEvent: {}
+[15.780212] (-) TimerEvent: {}
+[15.889851] (cpp01_topic) StdoutLine: {'line': b'[100%] Built target demo02_listener_str\n'}
+[15.890223] (-) TimerEvent: {}
+[15.922027] (cpp01_topic) CommandEnded: {'returncode': 0}
+[15.927913] (cpp01_topic) JobProgress: {'identifier': 'cpp01_topic', 'progress': 'install'}
+[15.957337] (cpp01_topic) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/jerry/ws01_plumbing/build/cpp01_topic'], 'cwd': '/home/jerry/ws01_plumbing/build/cpp01_topic', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:en'), ('USER', 'jerry'), ('LC_TIME', 'en_US.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/jerry'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.103.1'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'en_US.UTF-8'), ('MANAGERPID', '2524'), ('SYSTEMD_EXEC_PID', '2672'), ('IM_CONFIG_CHECK_ENV', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3456'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/jerry/ws01_plumbing/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'jerry'), ('JOURNAL_STREAM', '8:12832'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'jerry'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/jerry-VirtualBox:@/tmp/.ICE-unix/2645,unix/jerry-VirtualBox:/tmp/.ICE-unix/2645'), ('INVOCATION_ID', 'afb078934bb541f1a976b2b63f2bb039'), ('PAPERSIZE', 'letter'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_US.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'en_US.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.RTLSB3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/jerry/ws01_plumbing/install/py01_topic:/home/jerry/ws01_plumbing/install/cpp01_topic:/home/jerry/ws01_plumbing/install/base_interfaces_demo:/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_US.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_US.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'en_US.UTF-8'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/jerry/ws01_plumbing/build/cpp01_topic'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CLUTTER_IM_MODULE', 'fcitx'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/jerry/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_US.UTF-8'), ('LC_PAPER', 'en_US.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/jerry/ws01_plumbing/install/base_interfaces_demo:/home/jerry/ws01_plumbing/install/cpp01_topic:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble')]), 'shell': False}
+[15.983971] (cpp01_topic) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[15.984585] (cpp01_topic) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/ws01_plumbing/install/cpp01_topic/lib/cpp01_topic/demo01_talker_str\n'}
+[15.987672] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/jerry/ws01_plumbing/install/cpp01_topic/lib/cpp01_topic/demo02_listener_str\n'}
+[15.991979] (cpp01_topic) StdoutLine: {'line': b'-- Set runtime path of "/home/jerry/ws01_plumbing/install/cpp01_topic/lib/cpp01_topic/demo02_listener_str" to ""\n'}
+[15.992255] (-) TimerEvent: {}
+[15.993712] (cpp01_topic) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/ws01_plumbing/install/cpp01_topic/share/ament_index/resource_index/package_run_dependencies/cpp01_topic\n'}
+[15.993970] (cpp01_topic) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/ws01_plumbing/install/cpp01_topic/share/ament_index/resource_index/parent_prefix_path/cpp01_topic\n'}
+[15.994388] (cpp01_topic) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/ws01_plumbing/install/cpp01_topic/share/cpp01_topic/environment/ament_prefix_path.sh\n'}
+[15.994736] (cpp01_topic) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/ws01_plumbing/install/cpp01_topic/share/cpp01_topic/environment/ament_prefix_path.dsv\n'}
+[15.995343] (cpp01_topic) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/ws01_plumbing/install/cpp01_topic/share/cpp01_topic/environment/path.sh\n'}
+[15.995448] (cpp01_topic) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/ws01_plumbing/install/cpp01_topic/share/cpp01_topic/environment/path.dsv\n'}
+[15.995582] (cpp01_topic) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/ws01_plumbing/install/cpp01_topic/share/cpp01_topic/local_setup.bash\n'}
+[15.995660] (cpp01_topic) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/ws01_plumbing/install/cpp01_topic/share/cpp01_topic/local_setup.sh\n'}
+[15.995732] (cpp01_topic) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/ws01_plumbing/install/cpp01_topic/share/cpp01_topic/local_setup.zsh\n'}
+[15.995833] (cpp01_topic) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/ws01_plumbing/install/cpp01_topic/share/cpp01_topic/local_setup.dsv\n'}
+[15.995906] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/jerry/ws01_plumbing/install/cpp01_topic/share/cpp01_topic/package.dsv\n'}
+[15.995978] (cpp01_topic) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/ws01_plumbing/install/cpp01_topic/share/ament_index/resource_index/packages/cpp01_topic\n'}
+[15.996099] (cpp01_topic) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/ws01_plumbing/install/cpp01_topic/share/cpp01_topic/cmake/cpp01_topicConfig.cmake\n'}
+[15.996177] (cpp01_topic) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/ws01_plumbing/install/cpp01_topic/share/cpp01_topic/cmake/cpp01_topicConfig-version.cmake\n'}
+[15.996248] (cpp01_topic) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/ws01_plumbing/install/cpp01_topic/share/cpp01_topic/package.xml\n'}
+[16.000406] (cpp01_topic) CommandEnded: {'returncode': 0}
+[16.052525] (cpp01_topic) JobEnded: {'identifier': 'cpp01_topic', 'rc': 0}
+[16.058119] (-) EventReactorShutdown: {}

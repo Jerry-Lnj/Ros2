@@ -1,0 +1,16 @@
+[0.078s] Invoking command in '/home/jerry/ws01_plumbing/build/cpp04_param': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jerry/ws01_plumbing/install/py04_param:/home/jerry/ws01_plumbing/install/py03_action:/home/jerry/ws01_plumbing/install/py02_service:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble /usr/bin/cmake --build /home/jerry/ws01_plumbing/build/cpp04_param -- -j4 -l4
+[0.397s] [35m[1mConsolidate compiler generated dependencies of target demo01_param_server[0m
+[0.412s] [ 16%] [32mBuilding CXX object CMakeFiles/demo02_param_client.dir/src/demo02_param_client.cpp.o[0m
+[0.412s] [ 50%] Built target demo00_param
+[0.484s] [ 83%] Built target demo01_param_server
+[6.481s] [01m[K/home/jerry/ws01_plumbing/src/cpp04_param/src/demo02_param_client.cpp:[m[K In function ‘[01m[Kint main(int, const char**)[m[K’:
+[6.482s] [01m[K/home/jerry/ws01_plumbing/src/cpp04_param/src/demo02_param_client.cpp:58:5:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K,[m[K’ or ‘[01m[K;[m[K’ before ‘[01m[Kif[m[K’
+[6.482s]    58 |     [01;31m[Kif[m[K (!flag){
+[6.482s]       |     [01;31m[K^~[m[K
+[6.482s] [01m[K/home/jerry/ws01_plumbing/src/cpp04_param/src/demo02_param_client.cpp:57:10:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kflag[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[6.482s]    57 |     bool [01;35m[Kflag[m[K = client->connect_server()
+[6.482s]       |          [01;35m[K^~~~[m[K
+[7.455s] gmake[2]: *** [CMakeFiles/demo02_param_client.dir/build.make:76: CMakeFiles/demo02_param_client.dir/src/demo02_param_client.cpp.o] Error 1
+[7.455s] gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/demo02_param_client.dir/all] Error 2
+[7.455s] gmake: *** [Makefile:146: all] Error 2
+[7.466s] Invoked command in '/home/jerry/ws01_plumbing/build/cpp04_param' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jerry/ws01_plumbing/install/py04_param:/home/jerry/ws01_plumbing/install/py03_action:/home/jerry/ws01_plumbing/install/py02_service:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble /usr/bin/cmake --build /home/jerry/ws01_plumbing/build/cpp04_param -- -j4 -l4

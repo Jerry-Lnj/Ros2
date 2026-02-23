@@ -1,0 +1,32 @@
+[0.061s] Invoking command in '/home/jerry/ws01_plumbing/build/cpp03_action': CMAKE_PREFIX_PATH=/home/jerry/ws01_plumbing/install/base_interfaces_demo:/home/jerry/ws01_plumbing/install/cpp03_action:/home/jerry/ws01_plumbing/install/cpp02_service:/home/jerry/ws01_plumbing/install/cpp01_topic:/home/jerry/ws01_plumbing/install/py02_service:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble /usr/bin/cmake --build /home/jerry/ws01_plumbing/build/cpp03_action -- -j4 -l4
+[0.213s] [35m[1mConsolidate compiler generated dependencies of target demo02_action_client[0m
+[0.268s] [ 50%] Built target demo01_action_server
+[0.278s] [ 75%] [32mBuilding CXX object CMakeFiles/demo02_action_client.dir/src/demo02_action_client.cpp.o[0m
+[5.905s] [01m[K/home/jerry/ws01_plumbing/src/cpp03_action/src/demo02_action_client.cpp:[m[K In member function ‘[01m[Kvoid ProgressActionClient::result_callback(const rclcpp_action::ClientGoalHandle<base_interfaces_demo::action::Progress>::WrappedResult&)[m[K’:
+[5.905s] [01m[K/home/jerry/ws01_plumbing/src/cpp03_action/src/demo02_action_client.cpp:90:91:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kresult[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.906s]    90 |     void result_callback([01;35m[Kconst rclcpp_action::ClientGoalHandle<Progress>::WrappedResult & result[m[K){
+[5.906s]       |                          [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~[m[K
+[8.883s] [100%] [32m[1mLinking CXX executable demo02_action_client[0m
+[9.244s] [100%] Built target demo02_action_client
+[9.267s] Invoked command in '/home/jerry/ws01_plumbing/build/cpp03_action' returned '0': CMAKE_PREFIX_PATH=/home/jerry/ws01_plumbing/install/base_interfaces_demo:/home/jerry/ws01_plumbing/install/cpp03_action:/home/jerry/ws01_plumbing/install/cpp02_service:/home/jerry/ws01_plumbing/install/cpp01_topic:/home/jerry/ws01_plumbing/install/py02_service:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble /usr/bin/cmake --build /home/jerry/ws01_plumbing/build/cpp03_action -- -j4 -l4
+[9.322s] Invoking command in '/home/jerry/ws01_plumbing/build/cpp03_action': CMAKE_PREFIX_PATH=/home/jerry/ws01_plumbing/install/base_interfaces_demo:/home/jerry/ws01_plumbing/install/cpp03_action:/home/jerry/ws01_plumbing/install/cpp02_service:/home/jerry/ws01_plumbing/install/cpp01_topic:/home/jerry/ws01_plumbing/install/py02_service:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble /usr/bin/cmake --install /home/jerry/ws01_plumbing/build/cpp03_action
+[9.323s] -- Install configuration: ""
+[9.323s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp03_action/lib/cpp03_action/demo01_action_server
+[9.323s] -- Installing: /home/jerry/ws01_plumbing/install/cpp03_action/lib/cpp03_action/demo02_action_client
+[9.324s] -- Set runtime path of "/home/jerry/ws01_plumbing/install/cpp03_action/lib/cpp03_action/demo02_action_client" to ""
+[9.324s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp03_action/share/ament_index/resource_index/package_run_dependencies/cpp03_action
+[9.324s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp03_action/share/ament_index/resource_index/parent_prefix_path/cpp03_action
+[9.324s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp03_action/share/cpp03_action/environment/ament_prefix_path.sh
+[9.324s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp03_action/share/cpp03_action/environment/ament_prefix_path.dsv
+[9.324s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp03_action/share/cpp03_action/environment/path.sh
+[9.325s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp03_action/share/cpp03_action/environment/path.dsv
+[9.325s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp03_action/share/cpp03_action/local_setup.bash
+[9.325s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp03_action/share/cpp03_action/local_setup.sh
+[9.325s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp03_action/share/cpp03_action/local_setup.zsh
+[9.325s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp03_action/share/cpp03_action/local_setup.dsv
+[9.325s] -- Installing: /home/jerry/ws01_plumbing/install/cpp03_action/share/cpp03_action/package.dsv
+[9.325s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp03_action/share/ament_index/resource_index/packages/cpp03_action
+[9.326s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp03_action/share/cpp03_action/cmake/cpp03_actionConfig.cmake
+[9.326s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp03_action/share/cpp03_action/cmake/cpp03_actionConfig-version.cmake
+[9.326s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp03_action/share/cpp03_action/package.xml
+[9.333s] Invoked command in '/home/jerry/ws01_plumbing/build/cpp03_action' returned '0': CMAKE_PREFIX_PATH=/home/jerry/ws01_plumbing/install/base_interfaces_demo:/home/jerry/ws01_plumbing/install/cpp03_action:/home/jerry/ws01_plumbing/install/cpp02_service:/home/jerry/ws01_plumbing/install/cpp01_topic:/home/jerry/ws01_plumbing/install/py02_service:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble /usr/bin/cmake --install /home/jerry/ws01_plumbing/build/cpp03_action

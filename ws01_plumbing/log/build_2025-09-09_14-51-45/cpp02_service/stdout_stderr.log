@@ -1,0 +1,38 @@
+[35m[1mConsolidate compiler generated dependencies of target demo02_client[0m
+[ 50%] Built target demo01_server
+[ 75%] [32mBuilding CXX object CMakeFiles/demo02_client.dir/src/demo02_client.cpp.o[0m
+[01m[K/home/jerry/ws01_plumbing/src/cpp02_service/src/demo02_client.cpp:53:29:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+   53 |     rclcpp::Client<AddInts> [01;31m[KSharedPtr[m[K client_;
+      |                             [01;31m[K^~~~~~~~~[m[K
+      |                                      [32m[K;[m[K
+[01m[K/home/jerry/ws01_plumbing/src/cpp02_service/src/demo02_client.cpp:53:39:[m[K [01;31m[Kerror: [m[K‘[01m[Kclient_[m[K’ does not name a type
+   53 |     rclcpp::Client<AddInts> SharedPtr [01;31m[Kclient_[m[K;
+      |                                       [01;31m[K^~~~~~~[m[K
+[01m[K/home/jerry/ws01_plumbing/src/cpp02_service/src/demo02_client.cpp:[m[K In constructor ‘[01m[KAddIntClient::AddIntClient()[m[K’:
+[01m[K/home/jerry/ws01_plumbing/src/cpp02_service/src/demo02_client.cpp:26:51:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krclcpp::Client<base_interfaces_demo::srv::AddInts>::Client()[m[K’
+   26 |     AddIntClient():Node("add_ints_client_node_cpp"[01;31m[K)[m[K{
+      |                                                   [01;31m[K^[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/jerry/ws01_plumbing/src/cpp02_service/src/demo02_client.cpp:18[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:464:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Client<ServiceT>::Client(rclcpp::node_interfaces::NodeBaseInterface*, rclcpp::node_interfaces::NodeGraphInterface::SharedPtr, const string&, rcl_client_options_t&) [with ServiceT = base_interfaces_demo::srv::AddInts; rclcpp::node_interfaces::NodeGraphInterface::SharedPtr = std::shared_ptr<rclcpp::node_interfaces::NodeGraphInterface>; std::string = std::__cxx11::basic_string<char>; rcl_client_options_t = rcl_client_options_s][m[K’
+  464 |   [01;36m[KClient[m[K(
+      |   [01;36m[K^~~~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:464:3:[m[K [01;36m[Knote: [m[K  candidate expects 4 arguments, 0 provided
+[01m[K/home/jerry/ws01_plumbing/src/cpp02_service/src/demo02_client.cpp:34:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kclient_[m[K’ was not declared in this scope
+   34 |         [01;31m[Kclient_[m[K = this->create_client<AddInts>("add_ints");
+      |         [01;31m[K^~~~~~~[m[K
+[01m[K/home/jerry/ws01_plumbing/src/cpp02_service/src/demo02_client.cpp:[m[K In member function ‘[01m[Kbool AddIntClient::connect_server()[m[K’:
+[01m[K/home/jerry/ws01_plumbing/src/cpp02_service/src/demo02_client.cpp:46:15:[m[K [01;31m[Kerror: [m[K‘[01m[Kclient_[m[K’ was not declared in this scope
+   46 |         while([01;31m[Kclient_[m[K->wait_for_server(2s))  // 循环以1s为超时时间连接服务器，知道连接到服务器才退出循环
+      |               [01;31m[K^~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/demo02_client.dir/build.make:76: CMakeFiles/demo02_client.dir/src/demo02_client.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/demo02_client.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

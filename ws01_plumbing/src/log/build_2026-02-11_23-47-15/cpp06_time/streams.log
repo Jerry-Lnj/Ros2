@@ -1,0 +1,26 @@
+[0.020s] Invoking command in '/home/jerry/ws01_plumbing/src/build/cpp06_time': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jerry/ws01_plumbing/src/install/py06_time:/opt/ros/humble /usr/bin/cmake --build /home/jerry/ws01_plumbing/src/build/cpp06_time -- -j4 -l4
+[0.110s] [35m[1mConsolidate compiler generated dependencies of target demo01_time[0m
+[0.153s] [ 50%] [32mBuilding CXX object CMakeFiles/demo01_time.dir/src/demo01_time.cpp.o[0m
+[3.718s] [100%] [32m[1mLinking CXX executable demo01_time[0m
+[3.988s] [100%] Built target demo01_time
+[4.015s] Invoked command in '/home/jerry/ws01_plumbing/src/build/cpp06_time' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jerry/ws01_plumbing/src/install/py06_time:/opt/ros/humble /usr/bin/cmake --build /home/jerry/ws01_plumbing/src/build/cpp06_time -- -j4 -l4
+[4.044s] Invoking command in '/home/jerry/ws01_plumbing/src/build/cpp06_time': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jerry/ws01_plumbing/src/install/py06_time:/opt/ros/humble /usr/bin/cmake --install /home/jerry/ws01_plumbing/src/build/cpp06_time
+[4.064s] -- Install configuration: ""
+[4.064s] -- Installing: /home/jerry/ws01_plumbing/src/install/cpp06_time/lib/cpp06_time/demo01_time
+[4.065s] -- Set runtime path of "/home/jerry/ws01_plumbing/src/install/cpp06_time/lib/cpp06_time/demo01_time" to ""
+[4.065s] -- Up-to-date: /home/jerry/ws01_plumbing/src/install/cpp06_time/share/ament_index/resource_index/package_run_dependencies/cpp06_time
+[4.065s] -- Up-to-date: /home/jerry/ws01_plumbing/src/install/cpp06_time/share/ament_index/resource_index/parent_prefix_path/cpp06_time
+[4.066s] -- Up-to-date: /home/jerry/ws01_plumbing/src/install/cpp06_time/share/cpp06_time/environment/ament_prefix_path.sh
+[4.066s] -- Up-to-date: /home/jerry/ws01_plumbing/src/install/cpp06_time/share/cpp06_time/environment/ament_prefix_path.dsv
+[4.066s] -- Up-to-date: /home/jerry/ws01_plumbing/src/install/cpp06_time/share/cpp06_time/environment/path.sh
+[4.066s] -- Up-to-date: /home/jerry/ws01_plumbing/src/install/cpp06_time/share/cpp06_time/environment/path.dsv
+[4.066s] -- Up-to-date: /home/jerry/ws01_plumbing/src/install/cpp06_time/share/cpp06_time/local_setup.bash
+[4.067s] -- Up-to-date: /home/jerry/ws01_plumbing/src/install/cpp06_time/share/cpp06_time/local_setup.sh
+[4.067s] -- Up-to-date: /home/jerry/ws01_plumbing/src/install/cpp06_time/share/cpp06_time/local_setup.zsh
+[4.073s] -- Up-to-date: /home/jerry/ws01_plumbing/src/install/cpp06_time/share/cpp06_time/local_setup.dsv
+[4.075s] -- Installing: /home/jerry/ws01_plumbing/src/install/cpp06_time/share/cpp06_time/package.dsv
+[4.076s] -- Up-to-date: /home/jerry/ws01_plumbing/src/install/cpp06_time/share/ament_index/resource_index/packages/cpp06_time
+[4.076s] -- Up-to-date: /home/jerry/ws01_plumbing/src/install/cpp06_time/share/cpp06_time/cmake/cpp06_timeConfig.cmake
+[4.076s] -- Up-to-date: /home/jerry/ws01_plumbing/src/install/cpp06_time/share/cpp06_time/cmake/cpp06_timeConfig-version.cmake
+[4.076s] -- Up-to-date: /home/jerry/ws01_plumbing/src/install/cpp06_time/share/cpp06_time/package.xml
+[4.080s] Invoked command in '/home/jerry/ws01_plumbing/src/build/cpp06_time' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jerry/ws01_plumbing/src/install/py06_time:/opt/ros/humble /usr/bin/cmake --install /home/jerry/ws01_plumbing/src/build/cpp06_time

@@ -1,0 +1,14 @@
+[0.030s] Invoking command in '/home/jerry/ws01_plumbing/build/cpp05_names': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jerry/ws01_plumbing/install/py05_names:/home/jerry/ws01_plumbing/install/py04_param:/home/jerry/ws01_plumbing/install/py03_action:/home/jerry/ws01_plumbing/install/py02_service:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble /usr/bin/cmake --build /home/jerry/ws01_plumbing/build/cpp05_names -- -j4 -l4
+[0.106s] [35m[1mConsolidate compiler generated dependencies of target demo01_names[0m
+[0.145s] [ 50%] [32mBuilding CXX object CMakeFiles/demo01_names.dir/src/demo01_names.cpp.o[0m
+[3.814s] [01m[K/home/jerry/ws01_plumbing/src/cpp05_names/src/demo01_names.cpp:23:47:[m[K [01;31m[Kerror: [m[K‘[01m[KSharedPrt[m[K’ in ‘[01m[Kclass rclcpp::Publisher<std_msgs::msg::String_<std::allocator<void> > >[m[K’ does not name a type
+[3.814s]    23 |     rclcpp::Publisher<std_msgs::msg::String>::[01;31m[KSharedPrt[m[K pub_;
+[3.814s]       |                                               [01;31m[K^~~~~~~~~[m[K
+[3.821s] [01m[K/home/jerry/ws01_plumbing/src/cpp05_names/src/demo01_names.cpp:[m[K In constructor ‘[01m[KMyNode::MyNode()[m[K’:
+[3.821s] [01m[K/home/jerry/ws01_plumbing/src/cpp05_names/src/demo01_names.cpp:19:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kpub_[m[K’ was not declared in this scope
+[3.822s]    19 |         [01;31m[Kpub_[m[K = this->create_publisher<std_msgs::msg::String>("/shi", 10);
+[3.822s]       |         [01;31m[K^~~~[m[K
+[4.930s] gmake[2]: *** [CMakeFiles/demo01_names.dir/build.make:76: CMakeFiles/demo01_names.dir/src/demo01_names.cpp.o] Error 1
+[4.934s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/demo01_names.dir/all] Error 2
+[4.934s] gmake: *** [Makefile:146: all] Error 2
+[4.940s] Invoked command in '/home/jerry/ws01_plumbing/build/cpp05_names' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jerry/ws01_plumbing/install/py05_names:/home/jerry/ws01_plumbing/install/py04_param:/home/jerry/ws01_plumbing/install/py03_action:/home/jerry/ws01_plumbing/install/py02_service:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble /usr/bin/cmake --build /home/jerry/ws01_plumbing/build/cpp05_names -- -j4 -l4

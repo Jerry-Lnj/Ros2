@@ -1,0 +1,68 @@
+[0.023s] Invoking command in '/home/jerry/ws00_helloworld/build/pkg01_helloworld_cpp': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/jerry/ws00_helloworld/src/pkg01_helloworld_cpp -DCMAKE_INSTALL_PREFIX=/home/jerry/ws00_helloworld/install/pkg01_helloworld_cpp
+[0.212s] -- The C compiler identification is GNU 11.4.0
+[0.306s] -- The CXX compiler identification is GNU 11.4.0
+[0.332s] -- Detecting C compiler ABI info
+[0.451s] -- Detecting C compiler ABI info - done
+[0.463s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.464s] -- Detecting C compile features
+[0.465s] -- Detecting C compile features - done
+[0.470s] -- Detecting CXX compiler ABI info
+[0.596s] -- Detecting CXX compiler ABI info - done
+[0.605s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.606s] -- Detecting CXX compile features
+[0.607s] -- Detecting CXX compile features - done
+[0.611s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.854s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.029s] -- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)
+[1.117s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.126s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.144s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.178s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.208s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.305s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.311s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.486s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[1.525s] -- Found FastRTPS: /opt/ros/humble/include  
+[1.585s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.606s] -- Looking for pthread.h
+[1.719s] -- Looking for pthread.h - found
+[1.721s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.836s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.836s] -- Found Threads: TRUE  
+[1.947s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.065s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.065s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/jerry/ws00_helloworld/src/pkg01_helloworld_cpp/include>
+[2.065s] -- Configured cppcheck exclude dirs and/or files: 
+[2.065s] -- Added test 'lint_cmake' to check CMake code style
+[2.067s] -- Added test 'uncrustify' to check C / C++ code style
+[2.067s] -- Configured uncrustify additional arguments: 
+[2.069s] -- Added test 'xmllint' to check XML markup files
+[2.073s] -- Configuring done
+[2.084s] -- Generating done
+[2.089s] -- Build files have been written to: /home/jerry/ws00_helloworld/build/pkg01_helloworld_cpp
+[2.103s] Invoked command in '/home/jerry/ws00_helloworld/build/pkg01_helloworld_cpp' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/jerry/ws00_helloworld/src/pkg01_helloworld_cpp -DCMAKE_INSTALL_PREFIX=/home/jerry/ws00_helloworld/install/pkg01_helloworld_cpp
+[2.106s] Invoking command in '/home/jerry/ws00_helloworld/build/pkg01_helloworld_cpp': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/jerry/ws00_helloworld/build/pkg01_helloworld_cpp -- -j4 -l4
+[2.180s] [ 50%] [32mBuilding CXX object CMakeFiles/helloworld.dir/src/helloworld.cpp.o[0m
+[6.135s] [100%] [32m[1mLinking CXX executable helloworld[0m
+[6.295s] [100%] Built target helloworld
+[6.315s] Invoked command in '/home/jerry/ws00_helloworld/build/pkg01_helloworld_cpp' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/jerry/ws00_helloworld/build/pkg01_helloworld_cpp -- -j4 -l4
+[6.339s] Invoking command in '/home/jerry/ws00_helloworld/build/pkg01_helloworld_cpp': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/jerry/ws00_helloworld/build/pkg01_helloworld_cpp
+[6.364s] -- Install configuration: ""
+[6.364s] -- Installing: /home/jerry/ws00_helloworld/install/pkg01_helloworld_cpp/lib/pkg01_helloworld_cpp/helloworld
+[6.365s] -- Set runtime path of "/home/jerry/ws00_helloworld/install/pkg01_helloworld_cpp/lib/pkg01_helloworld_cpp/helloworld" to ""
+[6.365s] -- Installing: /home/jerry/ws00_helloworld/install/pkg01_helloworld_cpp/share/ament_index/resource_index/package_run_dependencies/pkg01_helloworld_cpp
+[6.366s] -- Installing: /home/jerry/ws00_helloworld/install/pkg01_helloworld_cpp/share/ament_index/resource_index/parent_prefix_path/pkg01_helloworld_cpp
+[6.366s] -- Installing: /home/jerry/ws00_helloworld/install/pkg01_helloworld_cpp/share/pkg01_helloworld_cpp/environment/ament_prefix_path.sh
+[6.366s] -- Installing: /home/jerry/ws00_helloworld/install/pkg01_helloworld_cpp/share/pkg01_helloworld_cpp/environment/ament_prefix_path.dsv
+[6.367s] -- Installing: /home/jerry/ws00_helloworld/install/pkg01_helloworld_cpp/share/pkg01_helloworld_cpp/environment/path.sh
+[6.367s] -- Installing: /home/jerry/ws00_helloworld/install/pkg01_helloworld_cpp/share/pkg01_helloworld_cpp/environment/path.dsv
+[6.368s] -- Installing: /home/jerry/ws00_helloworld/install/pkg01_helloworld_cpp/share/pkg01_helloworld_cpp/local_setup.bash
+[6.368s] -- Installing: /home/jerry/ws00_helloworld/install/pkg01_helloworld_cpp/share/pkg01_helloworld_cpp/local_setup.sh
+[6.368s] -- Installing: /home/jerry/ws00_helloworld/install/pkg01_helloworld_cpp/share/pkg01_helloworld_cpp/local_setup.zsh
+[6.369s] -- Installing: /home/jerry/ws00_helloworld/install/pkg01_helloworld_cpp/share/pkg01_helloworld_cpp/local_setup.dsv
+[6.371s] -- Installing: /home/jerry/ws00_helloworld/install/pkg01_helloworld_cpp/share/pkg01_helloworld_cpp/package.dsv
+[6.371s] -- Installing: /home/jerry/ws00_helloworld/install/pkg01_helloworld_cpp/share/ament_index/resource_index/packages/pkg01_helloworld_cpp
+[6.372s] -- Installing: /home/jerry/ws00_helloworld/install/pkg01_helloworld_cpp/share/pkg01_helloworld_cpp/cmake/pkg01_helloworld_cppConfig.cmake
+[6.372s] -- Installing: /home/jerry/ws00_helloworld/install/pkg01_helloworld_cpp/share/pkg01_helloworld_cpp/cmake/pkg01_helloworld_cppConfig-version.cmake
+[6.373s] -- Installing: /home/jerry/ws00_helloworld/install/pkg01_helloworld_cpp/share/pkg01_helloworld_cpp/package.xml
+[6.373s] Invoked command in '/home/jerry/ws00_helloworld/build/pkg01_helloworld_cpp' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/jerry/ws00_helloworld/build/pkg01_helloworld_cpp

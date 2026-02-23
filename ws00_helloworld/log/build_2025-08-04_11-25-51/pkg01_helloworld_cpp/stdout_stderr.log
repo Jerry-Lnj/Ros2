@@ -1,0 +1,7 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/helloworld.dir/src/helloworld.cpp.o[0m
+[01m[K/home/jerry/ws00_helloworld/src/pkg01_helloworld_cpp/src/helloworld.cpp:34:5:[m[K [01;31m[Kerror: [m[Kexpected initializer before ‘[01m[Kmain[m[K’
+   34 | ini [01;31m[Kmain[m[K(int argc, char const *argv[])
+      |     [01;31m[K^~~~[m[K
+gmake[2]: *** [CMakeFiles/helloworld.dir/build.make:76: CMakeFiles/helloworld.dir/src/helloworld.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/helloworld.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

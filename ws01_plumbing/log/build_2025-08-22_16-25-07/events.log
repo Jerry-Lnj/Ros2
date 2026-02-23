@@ -1,0 +1,97 @@
+[0.000000] (-) TimerEvent: {}
+[0.001979] (-) JobUnselected: {'identifier': 'base_interfaces_demo'}
+[0.003594] (-) JobUnselected: {'identifier': 'py01_topic'}
+[0.003640] (cpp01_topic) JobQueued: {'identifier': 'cpp01_topic', 'dependencies': OrderedDict([('base_interfaces_demo', '/home/jerry/ws01_plumbing/install/base_interfaces_demo')])}
+[0.003745] (cpp01_topic) JobStarted: {'identifier': 'cpp01_topic'}
+[0.066150] (cpp01_topic) JobProgress: {'identifier': 'cpp01_topic', 'progress': 'cmake'}
+[0.069854] (cpp01_topic) JobProgress: {'identifier': 'cpp01_topic', 'progress': 'build'}
+[0.069967] (cpp01_topic) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/jerry/ws01_plumbing/build/cpp01_topic', '--', '-j4', '-l4'], 'cwd': '/home/jerry/ws01_plumbing/build/cpp01_topic', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:en'), ('USER', 'jerry'), ('LC_TIME', 'en_US.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/jerry'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.103.1'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'en_US.UTF-8'), ('MANAGERPID', '2605'), ('SYSTEMD_EXEC_PID', '2751'), ('IM_CONFIG_CHECK_ENV', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3391'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'jerry'), ('JOURNAL_STREAM', '8:11883'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'jerry'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/jerry-VirtualBox:@/tmp/.ICE-unix/2725,unix/jerry-VirtualBox:/tmp/.ICE-unix/2725'), ('INVOCATION_ID', '1939d23a8fd14ea39ba5f0a950b44fb0'), ('PAPERSIZE', 'letter'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_US.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'en_US.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.CDPHB3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/jerry/ws01_plumbing/install/base_interfaces_demo:/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_US.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_US.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'en_US.UTF-8'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/jerry/ws01_plumbing/build/cpp01_topic'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CLUTTER_IM_MODULE', 'fcitx'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_US.UTF-8'), ('LC_PAPER', 'en_US.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/jerry/ws01_plumbing/install/base_interfaces_demo:/opt/ros/humble')]), 'shell': False}
+[0.099902] (-) TimerEvent: {}
+[0.201505] (-) TimerEvent: {}
+[0.308060] (-) TimerEvent: {}
+[0.309211] (cpp01_topic) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target demo01_talker_str\x1b[0m\n'}
+[0.347800] (cpp01_topic) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/demo01_talker_str.dir/src/demo01_talker_str.cpp.o\x1b[0m\n'}
+[0.420894] (-) TimerEvent: {}
+[0.521554] (-) TimerEvent: {}
+[0.624495] (-) TimerEvent: {}
+[0.728626] (-) TimerEvent: {}
+[0.830864] (-) TimerEvent: {}
+[0.931383] (-) TimerEvent: {}
+[1.034717] (-) TimerEvent: {}
+[1.140913] (-) TimerEvent: {}
+[1.258032] (-) TimerEvent: {}
+[1.364925] (-) TimerEvent: {}
+[1.465493] (-) TimerEvent: {}
+[1.565969] (-) TimerEvent: {}
+[1.667699] (-) TimerEvent: {}
+[1.773191] (-) TimerEvent: {}
+[1.878889] (-) TimerEvent: {}
+[1.981526] (-) TimerEvent: {}
+[2.082707] (-) TimerEvent: {}
+[2.185601] (-) TimerEvent: {}
+[2.297305] (-) TimerEvent: {}
+[2.398712] (-) TimerEvent: {}
+[2.502354] (-) TimerEvent: {}
+[2.607719] (-) TimerEvent: {}
+[2.711880] (-) TimerEvent: {}
+[2.821442] (-) TimerEvent: {}
+[2.926327] (-) TimerEvent: {}
+[3.029440] (-) TimerEvent: {}
+[3.133030] (-) TimerEvent: {}
+[3.239368] (-) TimerEvent: {}
+[3.342507] (-) TimerEvent: {}
+[3.450464] (-) TimerEvent: {}
+[3.563495] (-) TimerEvent: {}
+[3.676124] (-) TimerEvent: {}
+[3.778294] (-) TimerEvent: {}
+[3.887979] (-) TimerEvent: {}
+[3.991790] (-) TimerEvent: {}
+[4.096416] (-) TimerEvent: {}
+[4.199593] (-) TimerEvent: {}
+[4.303656] (-) TimerEvent: {}
+[4.405016] (-) TimerEvent: {}
+[4.509631] (-) TimerEvent: {}
+[4.612693] (-) TimerEvent: {}
+[4.718089] (-) TimerEvent: {}
+[4.820267] (-) TimerEvent: {}
+[4.922567] (-) TimerEvent: {}
+[5.026522] (-) TimerEvent: {}
+[5.127467] (-) TimerEvent: {}
+[5.229478] (-) TimerEvent: {}
+[5.339658] (-) TimerEvent: {}
+[5.446370] (-) TimerEvent: {}
+[5.556028] (-) TimerEvent: {}
+[5.660484] (-) TimerEvent: {}
+[5.761430] (-) TimerEvent: {}
+[5.864475] (-) TimerEvent: {}
+[5.967732] (-) TimerEvent: {}
+[6.071950] (-) TimerEvent: {}
+[6.173384] (-) TimerEvent: {}
+[6.276748] (-) TimerEvent: {}
+[6.388160] (-) TimerEvent: {}
+[6.490379] (-) TimerEvent: {}
+[6.572688] (cpp01_topic) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jerry/ws01_plumbing/src/cpp01_topic/src/demo01_talker_str.cpp:45:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Krclcpp\x1b[m\x1b[K\xe2\x80\x99 does not name a type\n'}
+[6.572988] (cpp01_topic) StderrLine: {'line': b'   45 |     \x1b[01;31m\x1b[Krclcpp\x1b[m\x1b[K:TimerBase::Sharedprt timer_;\n'}
+[6.573079] (cpp01_topic) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[6.591705] (-) TimerEvent: {}
+[6.692532] (-) TimerEvent: {}
+[6.795641] (-) TimerEvent: {}
+[6.901165] (-) TimerEvent: {}
+[7.003604] (-) TimerEvent: {}
+[7.107255] (-) TimerEvent: {}
+[7.208065] (-) TimerEvent: {}
+[7.309927] (-) TimerEvent: {}
+[7.411331] (-) TimerEvent: {}
+[7.520351] (-) TimerEvent: {}
+[7.623320] (-) TimerEvent: {}
+[7.723787] (-) TimerEvent: {}
+[7.827652] (-) TimerEvent: {}
+[7.935159] (-) TimerEvent: {}
+[8.036525] (-) TimerEvent: {}
+[8.066820] (cpp01_topic) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/demo01_talker_str.dir/build.make:76: CMakeFiles/demo01_talker_str.dir/src/demo01_talker_str.cpp.o] Error 1\n'}
+[8.067335] (cpp01_topic) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/demo01_talker_str.dir/all] Error 2\n'}
+[8.067537] (cpp01_topic) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[8.073339] (cpp01_topic) CommandEnded: {'returncode': 2}
+[8.122057] (cpp01_topic) JobEnded: {'identifier': 'cpp01_topic', 'rc': 2}
+[8.136795] (-) TimerEvent: {}
+[8.138312] (-) EventReactorShutdown: {}

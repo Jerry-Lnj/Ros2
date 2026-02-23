@@ -1,0 +1,11 @@
+[35m[1mConsolidate compiler generated dependencies of target demo01_action_server[0m
+[ 25%] [32mBuilding CXX object CMakeFiles/demo02_action_client.dir/src/demo02_action_client.cpp.o[0m
+[ 75%] Built target demo01_action_server
+[01m[K/home/jerry/ws01_plumbing/src/cpp03_action/src/demo02_action_client.cpp:[m[K In function ‘[01m[Kint main(int, const char**)[m[K’:
+[01m[K/home/jerry/ws01_plumbing/src/cpp03_action/src/demo02_action_client.cpp:30:12:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K![m[K’ token
+   30 |     if[34m[K([m[Kargc[01;31m[K![m[K = 2){
+      |       [34m[K~[m[K    [01;31m[K^[m[K
+      |            [32m[K)[m[K
+gmake[2]: *** [CMakeFiles/demo02_action_client.dir/build.make:76: CMakeFiles/demo02_action_client.dir/src/demo02_action_client.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/demo02_action_client.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

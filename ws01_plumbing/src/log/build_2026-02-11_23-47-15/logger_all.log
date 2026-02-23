@@ -1,0 +1,270 @@
+[0.139s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'cpp06_time']
+[0.139s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['cpp06_time'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x743898eaf3a0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x743898eaee90>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x743898eaee90>>)
+[0.285s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.286s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.286s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.288s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.288s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.288s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.288s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/jerry/ws01_plumbing/src'
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.289s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.289s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.289s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.299s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(base_interfaces_demo) by extensions ['ignore', 'ignore_ament_install']
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(base_interfaces_demo) by extension 'ignore'
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(base_interfaces_demo) by extension 'ignore_ament_install'
+[0.303s] Level 1:colcon.colcon_core.package_identification:_identify(base_interfaces_demo) by extensions ['colcon_pkg']
+[0.303s] Level 1:colcon.colcon_core.package_identification:_identify(base_interfaces_demo) by extension 'colcon_pkg'
+[0.303s] Level 1:colcon.colcon_core.package_identification:_identify(base_interfaces_demo) by extensions ['colcon_meta']
+[0.303s] Level 1:colcon.colcon_core.package_identification:_identify(base_interfaces_demo) by extension 'colcon_meta'
+[0.303s] Level 1:colcon.colcon_core.package_identification:_identify(base_interfaces_demo) by extensions ['ros']
+[0.303s] Level 1:colcon.colcon_core.package_identification:_identify(base_interfaces_demo) by extension 'ros'
+[0.305s] DEBUG:colcon.colcon_core.package_identification:Package 'base_interfaces_demo' with type 'ros.ament_cmake' and name 'base_interfaces_demo'
+[0.308s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.309s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.310s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.312s] Level 1:colcon.colcon_core.package_identification:_identify(cpp01_topic) by extensions ['ignore', 'ignore_ament_install']
+[0.312s] Level 1:colcon.colcon_core.package_identification:_identify(cpp01_topic) by extension 'ignore'
+[0.312s] Level 1:colcon.colcon_core.package_identification:_identify(cpp01_topic) by extension 'ignore_ament_install'
+[0.312s] Level 1:colcon.colcon_core.package_identification:_identify(cpp01_topic) by extensions ['colcon_pkg']
+[0.312s] Level 1:colcon.colcon_core.package_identification:_identify(cpp01_topic) by extension 'colcon_pkg'
+[0.312s] Level 1:colcon.colcon_core.package_identification:_identify(cpp01_topic) by extensions ['colcon_meta']
+[0.312s] Level 1:colcon.colcon_core.package_identification:_identify(cpp01_topic) by extension 'colcon_meta'
+[0.312s] Level 1:colcon.colcon_core.package_identification:_identify(cpp01_topic) by extensions ['ros']
+[0.312s] Level 1:colcon.colcon_core.package_identification:_identify(cpp01_topic) by extension 'ros'
+[0.313s] DEBUG:colcon.colcon_core.package_identification:Package 'cpp01_topic' with type 'ros.ament_cmake' and name 'cpp01_topic'
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(cpp02_service) by extensions ['ignore', 'ignore_ament_install']
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(cpp02_service) by extension 'ignore'
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(cpp02_service) by extension 'ignore_ament_install'
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(cpp02_service) by extensions ['colcon_pkg']
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(cpp02_service) by extension 'colcon_pkg'
+[0.315s] Level 1:colcon.colcon_core.package_identification:_identify(cpp02_service) by extensions ['colcon_meta']
+[0.315s] Level 1:colcon.colcon_core.package_identification:_identify(cpp02_service) by extension 'colcon_meta'
+[0.315s] Level 1:colcon.colcon_core.package_identification:_identify(cpp02_service) by extensions ['ros']
+[0.315s] Level 1:colcon.colcon_core.package_identification:_identify(cpp02_service) by extension 'ros'
+[0.315s] DEBUG:colcon.colcon_core.package_identification:Package 'cpp02_service' with type 'ros.ament_cmake' and name 'cpp02_service'
+[0.316s] Level 1:colcon.colcon_core.package_identification:_identify(cpp03_action) by extensions ['ignore', 'ignore_ament_install']
+[0.316s] Level 1:colcon.colcon_core.package_identification:_identify(cpp03_action) by extension 'ignore'
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(cpp03_action) by extension 'ignore_ament_install'
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(cpp03_action) by extensions ['colcon_pkg']
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(cpp03_action) by extension 'colcon_pkg'
+[0.318s] Level 1:colcon.colcon_core.package_identification:_identify(cpp03_action) by extensions ['colcon_meta']
+[0.318s] Level 1:colcon.colcon_core.package_identification:_identify(cpp03_action) by extension 'colcon_meta'
+[0.318s] Level 1:colcon.colcon_core.package_identification:_identify(cpp03_action) by extensions ['ros']
+[0.318s] Level 1:colcon.colcon_core.package_identification:_identify(cpp03_action) by extension 'ros'
+[0.319s] DEBUG:colcon.colcon_core.package_identification:Package 'cpp03_action' with type 'ros.ament_cmake' and name 'cpp03_action'
+[0.319s] Level 1:colcon.colcon_core.package_identification:_identify(cpp04_param) by extensions ['ignore', 'ignore_ament_install']
+[0.321s] Level 1:colcon.colcon_core.package_identification:_identify(cpp04_param) by extension 'ignore'
+[0.321s] Level 1:colcon.colcon_core.package_identification:_identify(cpp04_param) by extension 'ignore_ament_install'
+[0.321s] Level 1:colcon.colcon_core.package_identification:_identify(cpp04_param) by extensions ['colcon_pkg']
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(cpp04_param) by extension 'colcon_pkg'
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(cpp04_param) by extensions ['colcon_meta']
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(cpp04_param) by extension 'colcon_meta'
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(cpp04_param) by extensions ['ros']
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(cpp04_param) by extension 'ros'
+[0.326s] DEBUG:colcon.colcon_core.package_identification:Package 'cpp04_param' with type 'ros.ament_cmake' and name 'cpp04_param'
+[0.326s] Level 1:colcon.colcon_core.package_identification:_identify(cpp05_names) by extensions ['ignore', 'ignore_ament_install']
+[0.326s] Level 1:colcon.colcon_core.package_identification:_identify(cpp05_names) by extension 'ignore'
+[0.326s] Level 1:colcon.colcon_core.package_identification:_identify(cpp05_names) by extension 'ignore_ament_install'
+[0.327s] Level 1:colcon.colcon_core.package_identification:_identify(cpp05_names) by extensions ['colcon_pkg']
+[0.327s] Level 1:colcon.colcon_core.package_identification:_identify(cpp05_names) by extension 'colcon_pkg'
+[0.327s] Level 1:colcon.colcon_core.package_identification:_identify(cpp05_names) by extensions ['colcon_meta']
+[0.327s] Level 1:colcon.colcon_core.package_identification:_identify(cpp05_names) by extension 'colcon_meta'
+[0.327s] Level 1:colcon.colcon_core.package_identification:_identify(cpp05_names) by extensions ['ros']
+[0.327s] Level 1:colcon.colcon_core.package_identification:_identify(cpp05_names) by extension 'ros'
+[0.328s] DEBUG:colcon.colcon_core.package_identification:Package 'cpp05_names' with type 'ros.ament_cmake' and name 'cpp05_names'
+[0.328s] Level 1:colcon.colcon_core.package_identification:_identify(cpp06_time) by extensions ['ignore', 'ignore_ament_install']
+[0.328s] Level 1:colcon.colcon_core.package_identification:_identify(cpp06_time) by extension 'ignore'
+[0.328s] Level 1:colcon.colcon_core.package_identification:_identify(cpp06_time) by extension 'ignore_ament_install'
+[0.328s] Level 1:colcon.colcon_core.package_identification:_identify(cpp06_time) by extensions ['colcon_pkg']
+[0.328s] Level 1:colcon.colcon_core.package_identification:_identify(cpp06_time) by extension 'colcon_pkg'
+[0.328s] Level 1:colcon.colcon_core.package_identification:_identify(cpp06_time) by extensions ['colcon_meta']
+[0.328s] Level 1:colcon.colcon_core.package_identification:_identify(cpp06_time) by extension 'colcon_meta'
+[0.328s] Level 1:colcon.colcon_core.package_identification:_identify(cpp06_time) by extensions ['ros']
+[0.328s] Level 1:colcon.colcon_core.package_identification:_identify(cpp06_time) by extension 'ros'
+[0.329s] DEBUG:colcon.colcon_core.package_identification:Package 'cpp06_time' with type 'ros.ament_cmake' and name 'cpp06_time'
+[0.329s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.329s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.329s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.329s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.330s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.330s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.330s] Level 1:colcon.colcon_core.package_identification:_identify(py01_topic) by extensions ['ignore', 'ignore_ament_install']
+[0.330s] Level 1:colcon.colcon_core.package_identification:_identify(py01_topic) by extension 'ignore'
+[0.330s] Level 1:colcon.colcon_core.package_identification:_identify(py01_topic) by extension 'ignore_ament_install'
+[0.330s] Level 1:colcon.colcon_core.package_identification:_identify(py01_topic) by extensions ['colcon_pkg']
+[0.330s] Level 1:colcon.colcon_core.package_identification:_identify(py01_topic) by extension 'colcon_pkg'
+[0.330s] Level 1:colcon.colcon_core.package_identification:_identify(py01_topic) by extensions ['colcon_meta']
+[0.330s] Level 1:colcon.colcon_core.package_identification:_identify(py01_topic) by extension 'colcon_meta'
+[0.330s] Level 1:colcon.colcon_core.package_identification:_identify(py01_topic) by extensions ['ros']
+[0.330s] Level 1:colcon.colcon_core.package_identification:_identify(py01_topic) by extension 'ros'
+[0.332s] DEBUG:colcon.colcon_core.package_identification:Package 'py01_topic' with type 'ros.ament_python' and name 'py01_topic'
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(py02_service) by extensions ['ignore', 'ignore_ament_install']
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(py02_service) by extension 'ignore'
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(py02_service) by extension 'ignore_ament_install'
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(py02_service) by extensions ['colcon_pkg']
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(py02_service) by extension 'colcon_pkg'
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(py02_service) by extensions ['colcon_meta']
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(py02_service) by extension 'colcon_meta'
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(py02_service) by extensions ['ros']
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(py02_service) by extension 'ros'
+[0.333s] DEBUG:colcon.colcon_core.package_identification:Package 'py02_service' with type 'ros.ament_python' and name 'py02_service'
+[0.333s] Level 1:colcon.colcon_core.package_identification:_identify(py03_action) by extensions ['ignore', 'ignore_ament_install']
+[0.334s] Level 1:colcon.colcon_core.package_identification:_identify(py03_action) by extension 'ignore'
+[0.334s] Level 1:colcon.colcon_core.package_identification:_identify(py03_action) by extension 'ignore_ament_install'
+[0.334s] Level 1:colcon.colcon_core.package_identification:_identify(py03_action) by extensions ['colcon_pkg']
+[0.334s] Level 1:colcon.colcon_core.package_identification:_identify(py03_action) by extension 'colcon_pkg'
+[0.334s] Level 1:colcon.colcon_core.package_identification:_identify(py03_action) by extensions ['colcon_meta']
+[0.334s] Level 1:colcon.colcon_core.package_identification:_identify(py03_action) by extension 'colcon_meta'
+[0.334s] Level 1:colcon.colcon_core.package_identification:_identify(py03_action) by extensions ['ros']
+[0.334s] Level 1:colcon.colcon_core.package_identification:_identify(py03_action) by extension 'ros'
+[0.335s] DEBUG:colcon.colcon_core.package_identification:Package 'py03_action' with type 'ros.ament_python' and name 'py03_action'
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(py04_param) by extensions ['ignore', 'ignore_ament_install']
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(py04_param) by extension 'ignore'
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(py04_param) by extension 'ignore_ament_install'
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(py04_param) by extensions ['colcon_pkg']
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(py04_param) by extension 'colcon_pkg'
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(py04_param) by extensions ['colcon_meta']
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(py04_param) by extension 'colcon_meta'
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(py04_param) by extensions ['ros']
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(py04_param) by extension 'ros'
+[0.336s] DEBUG:colcon.colcon_core.package_identification:Package 'py04_param' with type 'ros.ament_python' and name 'py04_param'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(py05_names) by extensions ['ignore', 'ignore_ament_install']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(py05_names) by extension 'ignore'
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(py05_names) by extension 'ignore_ament_install'
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(py05_names) by extensions ['colcon_pkg']
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(py05_names) by extension 'colcon_pkg'
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(py05_names) by extensions ['colcon_meta']
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(py05_names) by extension 'colcon_meta'
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(py05_names) by extensions ['ros']
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(py05_names) by extension 'ros'
+[0.338s] DEBUG:colcon.colcon_core.package_identification:Package 'py05_names' with type 'ros.ament_python' and name 'py05_names'
+[0.338s] Level 1:colcon.colcon_core.package_identification:_identify(py06_time) by extensions ['ignore', 'ignore_ament_install']
+[0.339s] Level 1:colcon.colcon_core.package_identification:_identify(py06_time) by extension 'ignore'
+[0.339s] Level 1:colcon.colcon_core.package_identification:_identify(py06_time) by extension 'ignore_ament_install'
+[0.339s] Level 1:colcon.colcon_core.package_identification:_identify(py06_time) by extensions ['colcon_pkg']
+[0.339s] Level 1:colcon.colcon_core.package_identification:_identify(py06_time) by extension 'colcon_pkg'
+[0.339s] Level 1:colcon.colcon_core.package_identification:_identify(py06_time) by extensions ['colcon_meta']
+[0.339s] Level 1:colcon.colcon_core.package_identification:_identify(py06_time) by extension 'colcon_meta'
+[0.339s] Level 1:colcon.colcon_core.package_identification:_identify(py06_time) by extensions ['ros']
+[0.339s] Level 1:colcon.colcon_core.package_identification:_identify(py06_time) by extension 'ros'
+[0.340s] DEBUG:colcon.colcon_core.package_identification:Package 'py06_time' with type 'ros.ament_python' and name 'py06_time'
+[0.340s] Level 1:colcon.colcon_core.package_identification:_identify(tutorails_plumbing) by extensions ['ignore', 'ignore_ament_install']
+[0.340s] Level 1:colcon.colcon_core.package_identification:_identify(tutorails_plumbing) by extension 'ignore'
+[0.340s] Level 1:colcon.colcon_core.package_identification:_identify(tutorails_plumbing) by extension 'ignore_ament_install'
+[0.340s] Level 1:colcon.colcon_core.package_identification:_identify(tutorails_plumbing) by extensions ['colcon_pkg']
+[0.340s] Level 1:colcon.colcon_core.package_identification:_identify(tutorails_plumbing) by extension 'colcon_pkg'
+[0.340s] Level 1:colcon.colcon_core.package_identification:_identify(tutorails_plumbing) by extensions ['colcon_meta']
+[0.340s] Level 1:colcon.colcon_core.package_identification:_identify(tutorails_plumbing) by extension 'colcon_meta'
+[0.340s] Level 1:colcon.colcon_core.package_identification:_identify(tutorails_plumbing) by extensions ['ros']
+[0.340s] Level 1:colcon.colcon_core.package_identification:_identify(tutorails_plumbing) by extension 'ros'
+[0.341s] DEBUG:colcon.colcon_core.package_identification:Package 'tutorails_plumbing' with type 'ros.ament_cmake' and name 'tutorails_plumbing'
+[0.341s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.341s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.341s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.341s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.341s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.363s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'base_interfaces_demo' in 'base_interfaces_demo'
+[0.363s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'cpp04_param' in 'cpp04_param'
+[0.363s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'cpp05_names' in 'cpp05_names'
+[0.364s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'py04_param' in 'py04_param'
+[0.364s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'py05_names' in 'py05_names'
+[0.364s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'py06_time' in 'py06_time'
+[0.364s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'cpp01_topic' in 'cpp01_topic'
+[0.364s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'cpp02_service' in 'cpp02_service'
+[0.364s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'cpp03_action' in 'cpp03_action'
+[0.364s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'py01_topic' in 'py01_topic'
+[0.364s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'py02_service' in 'py02_service'
+[0.364s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'py03_action' in 'py03_action'
+[0.364s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'tutorails_plumbing' in 'tutorails_plumbing'
+[0.365s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.365s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.367s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 2 installed packages in /home/jerry/ws01_plumbing/src/install
+[0.368s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 271 installed packages in /opt/ros/humble
+[0.383s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.423s] Level 5:colcon.colcon_core.verb:set package 'cpp06_time' build argument 'cmake_args' from command line to 'None'
+[0.425s] Level 5:colcon.colcon_core.verb:set package 'cpp06_time' build argument 'cmake_target' from command line to 'None'
+[0.425s] Level 5:colcon.colcon_core.verb:set package 'cpp06_time' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.426s] Level 5:colcon.colcon_core.verb:set package 'cpp06_time' build argument 'cmake_clean_cache' from command line to 'False'
+[0.426s] Level 5:colcon.colcon_core.verb:set package 'cpp06_time' build argument 'cmake_clean_first' from command line to 'False'
+[0.426s] Level 5:colcon.colcon_core.verb:set package 'cpp06_time' build argument 'cmake_force_configure' from command line to 'False'
+[0.426s] Level 5:colcon.colcon_core.verb:set package 'cpp06_time' build argument 'ament_cmake_args' from command line to 'None'
+[0.426s] Level 5:colcon.colcon_core.verb:set package 'cpp06_time' build argument 'catkin_cmake_args' from command line to 'None'
+[0.426s] Level 5:colcon.colcon_core.verb:set package 'cpp06_time' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.426s] DEBUG:colcon.colcon_core.verb:Building package 'cpp06_time' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jerry/ws01_plumbing/src/build/cpp06_time', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jerry/ws01_plumbing/src/install/cpp06_time', 'merge_install': False, 'path': '/home/jerry/ws01_plumbing/src/cpp06_time', 'symlink_install': False, 'test_result_base': None}
+[0.426s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.432s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.433s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/jerry/ws01_plumbing/src/cpp06_time' with build type 'ament_cmake'
+[0.434s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/jerry/ws01_plumbing/src/cpp06_time'
+[0.439s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.439s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.439s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.457s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jerry/ws01_plumbing/src/build/cpp06_time': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jerry/ws01_plumbing/src/install/py06_time:/opt/ros/humble /usr/bin/cmake --build /home/jerry/ws01_plumbing/src/build/cpp06_time -- -j4 -l4
+[4.452s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jerry/ws01_plumbing/src/build/cpp06_time' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jerry/ws01_plumbing/src/install/py06_time:/opt/ros/humble /usr/bin/cmake --build /home/jerry/ws01_plumbing/src/build/cpp06_time -- -j4 -l4
+[4.481s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jerry/ws01_plumbing/src/build/cpp06_time': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jerry/ws01_plumbing/src/install/py06_time:/opt/ros/humble /usr/bin/cmake --install /home/jerry/ws01_plumbing/src/build/cpp06_time
+[4.514s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(cpp06_time)
+[4.518s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jerry/ws01_plumbing/src/build/cpp06_time' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jerry/ws01_plumbing/src/install/py06_time:/opt/ros/humble /usr/bin/cmake --install /home/jerry/ws01_plumbing/src/build/cpp06_time
+[4.522s] Level 1:colcon.colcon_core.environment:checking '/home/jerry/ws01_plumbing/src/install/cpp06_time' for CMake module files
+[4.523s] Level 1:colcon.colcon_core.environment:checking '/home/jerry/ws01_plumbing/src/install/cpp06_time' for CMake config files
+[4.523s] Level 1:colcon.colcon_core.shell:create_environment_hook('cpp06_time', 'cmake_prefix_path')
+[4.523s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jerry/ws01_plumbing/src/install/cpp06_time/share/cpp06_time/hook/cmake_prefix_path.ps1'
+[4.524s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jerry/ws01_plumbing/src/install/cpp06_time/share/cpp06_time/hook/cmake_prefix_path.dsv'
+[4.526s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jerry/ws01_plumbing/src/install/cpp06_time/share/cpp06_time/hook/cmake_prefix_path.sh'
+[4.528s] Level 1:colcon.colcon_core.environment:checking '/home/jerry/ws01_plumbing/src/install/cpp06_time/lib'
+[4.529s] Level 1:colcon.colcon_core.environment:checking '/home/jerry/ws01_plumbing/src/install/cpp06_time/bin'
+[4.530s] Level 1:colcon.colcon_core.environment:checking '/home/jerry/ws01_plumbing/src/install/cpp06_time/lib/pkgconfig/cpp06_time.pc'
+[4.531s] Level 1:colcon.colcon_core.environment:checking '/home/jerry/ws01_plumbing/src/install/cpp06_time/lib/python3.10/site-packages'
+[4.531s] Level 1:colcon.colcon_core.environment:checking '/home/jerry/ws01_plumbing/src/install/cpp06_time/bin'
+[4.531s] INFO:colcon.colcon_core.shell:Creating package script '/home/jerry/ws01_plumbing/src/install/cpp06_time/share/cpp06_time/package.ps1'
+[4.532s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jerry/ws01_plumbing/src/install/cpp06_time/share/cpp06_time/package.dsv'
+[4.535s] INFO:colcon.colcon_core.shell:Creating package script '/home/jerry/ws01_plumbing/src/install/cpp06_time/share/cpp06_time/package.sh'
+[4.537s] INFO:colcon.colcon_core.shell:Creating package script '/home/jerry/ws01_plumbing/src/install/cpp06_time/share/cpp06_time/package.bash'
+[4.538s] INFO:colcon.colcon_core.shell:Creating package script '/home/jerry/ws01_plumbing/src/install/cpp06_time/share/cpp06_time/package.zsh'
+[4.539s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jerry/ws01_plumbing/src/install/cpp06_time/share/colcon-core/packages/cpp06_time)
+[4.540s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(cpp06_time)
+[4.541s] Level 1:colcon.colcon_core.environment:checking '/home/jerry/ws01_plumbing/src/install/cpp06_time' for CMake module files
+[4.541s] Level 1:colcon.colcon_core.environment:checking '/home/jerry/ws01_plumbing/src/install/cpp06_time' for CMake config files
+[4.541s] Level 1:colcon.colcon_core.shell:create_environment_hook('cpp06_time', 'cmake_prefix_path')
+[4.542s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jerry/ws01_plumbing/src/install/cpp06_time/share/cpp06_time/hook/cmake_prefix_path.ps1'
+[4.543s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jerry/ws01_plumbing/src/install/cpp06_time/share/cpp06_time/hook/cmake_prefix_path.dsv'
+[4.544s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jerry/ws01_plumbing/src/install/cpp06_time/share/cpp06_time/hook/cmake_prefix_path.sh'
+[4.549s] Level 1:colcon.colcon_core.environment:checking '/home/jerry/ws01_plumbing/src/install/cpp06_time/lib'
+[4.550s] Level 1:colcon.colcon_core.environment:checking '/home/jerry/ws01_plumbing/src/install/cpp06_time/bin'
+[4.550s] Level 1:colcon.colcon_core.environment:checking '/home/jerry/ws01_plumbing/src/install/cpp06_time/lib/pkgconfig/cpp06_time.pc'
+[4.550s] Level 1:colcon.colcon_core.environment:checking '/home/jerry/ws01_plumbing/src/install/cpp06_time/lib/python3.10/site-packages'
+[4.550s] Level 1:colcon.colcon_core.environment:checking '/home/jerry/ws01_plumbing/src/install/cpp06_time/bin'
+[4.552s] INFO:colcon.colcon_core.shell:Creating package script '/home/jerry/ws01_plumbing/src/install/cpp06_time/share/cpp06_time/package.ps1'
+[4.554s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jerry/ws01_plumbing/src/install/cpp06_time/share/cpp06_time/package.dsv'
+[4.555s] INFO:colcon.colcon_core.shell:Creating package script '/home/jerry/ws01_plumbing/src/install/cpp06_time/share/cpp06_time/package.sh'
+[4.556s] INFO:colcon.colcon_core.shell:Creating package script '/home/jerry/ws01_plumbing/src/install/cpp06_time/share/cpp06_time/package.bash'
+[4.557s] INFO:colcon.colcon_core.shell:Creating package script '/home/jerry/ws01_plumbing/src/install/cpp06_time/share/cpp06_time/package.zsh'
+[4.558s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jerry/ws01_plumbing/src/install/cpp06_time/share/colcon-core/packages/cpp06_time)
+[4.559s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[4.559s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[4.559s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[4.559s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[4.569s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[4.569s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[4.569s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[4.590s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[4.590s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jerry/ws01_plumbing/src/install/local_setup.ps1'
+[4.592s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/jerry/ws01_plumbing/src/install/_local_setup_util_ps1.py'
+[4.596s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jerry/ws01_plumbing/src/install/setup.ps1'
+[4.598s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jerry/ws01_plumbing/src/install/local_setup.sh'
+[4.599s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/jerry/ws01_plumbing/src/install/_local_setup_util_sh.py'
+[4.600s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jerry/ws01_plumbing/src/install/setup.sh'
+[4.602s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jerry/ws01_plumbing/src/install/local_setup.bash'
+[4.602s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jerry/ws01_plumbing/src/install/setup.bash'
+[4.604s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jerry/ws01_plumbing/src/install/local_setup.zsh'
+[4.605s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jerry/ws01_plumbing/src/install/setup.zsh'

@@ -1,0 +1,80 @@
+[0.000000] (-) TimerEvent: {}
+[0.000731] (-) JobUnselected: {'identifier': 'base_interfaces_demo'}
+[0.002118] (-) JobUnselected: {'identifier': 'cpp01_topic'}
+[0.002437] (-) JobUnselected: {'identifier': 'cpp02_service'}
+[0.002548] (-) JobUnselected: {'identifier': 'cpp03_action'}
+[0.002627] (-) JobUnselected: {'identifier': 'cpp04_param'}
+[0.002699] (-) JobUnselected: {'identifier': 'py01_topic'}
+[0.002772] (-) JobUnselected: {'identifier': 'py02_service'}
+[0.002843] (-) JobUnselected: {'identifier': 'py03_action'}
+[0.002913] (-) JobUnselected: {'identifier': 'py04_param'}
+[0.002983] (-) JobUnselected: {'identifier': 'py05_names'}
+[0.003054] (-) JobUnselected: {'identifier': 'tutorails_plumbing'}
+[0.003127] (cpp05_names) JobQueued: {'identifier': 'cpp05_names', 'dependencies': OrderedDict()}
+[0.003203] (cpp05_names) JobStarted: {'identifier': 'cpp05_names'}
+[0.022099] (cpp05_names) JobProgress: {'identifier': 'cpp05_names', 'progress': 'cmake'}
+[0.023022] (cpp05_names) JobProgress: {'identifier': 'cpp05_names', 'progress': 'build'}
+[0.023317] (cpp05_names) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/jerry/ws01_plumbing/build/cpp05_names', '--', '-j4', '-l4'], 'cwd': '/home/jerry/ws01_plumbing/build/cpp05_names', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:en'), ('USER', 'jerry'), ('LC_TIME', 'en_US.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/jerry/ws01_plumbing/install/base_interfaces_demo/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/jerry'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.103.1'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'en_US.UTF-8'), ('MANAGERPID', '2521'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '2672'), ('BUNDLED_DEBUGPY_PATH', '/home/jerry/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/libs/debugpy'), ('IM_CONFIG_CHECK_ENV', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3463'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/jerry/ws01_plumbing/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'jerry'), ('JOURNAL_STREAM', '8:13526'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'jerry'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/jerry/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/scripts/noConfigScripts'), ('SESSION_MANAGER', 'local/jerry-VirtualBox:@/tmp/.ICE-unix/2651,unix/jerry-VirtualBox:/tmp/.ICE-unix/2651'), ('INVOCATION_ID', 'ac25369097474a2193ba31c3f67eb597'), ('PAPERSIZE', 'letter'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_US.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/jerry/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-14a205a3fdfb5e59.txt'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('PYTHONSTARTUP', '/home/jerry/.config/Code/User/workspaceStorage/17dd4307c5cb3da0b7505e2f2d6fb0ba/ms-python.python/pythonrc.py'), ('LC_TELEPHONE', 'en_US.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.HIRMF3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/jerry/ws01_plumbing/install/py05_names:/home/jerry/ws01_plumbing/install/py04_param:/home/jerry/ws01_plumbing/install/py03_action:/home/jerry/ws01_plumbing/install/py02_service:/home/jerry/ws01_plumbing/install/py01_topic:/home/jerry/ws01_plumbing/install/cpp05_names:/home/jerry/ws01_plumbing/install/cpp04_param:/home/jerry/ws01_plumbing/install/cpp03_action:/home/jerry/ws01_plumbing/install/cpp02_service:/home/jerry/ws01_plumbing/install/cpp01_topic:/home/jerry/ws01_plumbing/install/base_interfaces_demo:/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_US.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_US.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'en_US.UTF-8'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/jerry/ws01_plumbing/build/cpp05_names'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CLUTTER_IM_MODULE', 'fcitx'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/jerry/ws01_plumbing/install/py05_names/lib/python3.10/site-packages:/home/jerry/ws01_plumbing/install/py04_param/lib/python3.10/site-packages:/home/jerry/ws01_plumbing/install/py03_action/lib/python3.10/site-packages:/home/jerry/ws01_plumbing/install/py02_service/lib/python3.10/site-packages:/home/jerry/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages:/home/jerry/ws01_plumbing/install/base_interfaces_demo/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_US.UTF-8'), ('LC_PAPER', 'en_US.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/jerry/ws01_plumbing/install/cpp05_names:/home/jerry/ws01_plumbing/install/cpp04_param:/home/jerry/ws01_plumbing/install/cpp03_action:/home/jerry/ws01_plumbing/install/cpp02_service:/home/jerry/ws01_plumbing/install/cpp01_topic:/home/jerry/ws01_plumbing/install/base_interfaces_demo:/home/jerry/ws01_plumbing/install/py05_names:/home/jerry/ws01_plumbing/install/py04_param:/home/jerry/ws01_plumbing/install/py03_action:/home/jerry/ws01_plumbing/install/py02_service:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble')]), 'shell': False}
+[0.099427] (-) TimerEvent: {}
+[0.109557] (cpp05_names) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target demo01_names\x1b[0m\n'}
+[0.145833] (cpp05_names) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/demo01_names.dir/src/demo01_names.cpp.o\x1b[0m\n'}
+[0.201426] (-) TimerEvent: {}
+[0.303803] (-) TimerEvent: {}
+[0.413638] (-) TimerEvent: {}
+[0.517340] (-) TimerEvent: {}
+[0.622759] (-) TimerEvent: {}
+[0.723431] (-) TimerEvent: {}
+[0.827362] (-) TimerEvent: {}
+[0.931855] (-) TimerEvent: {}
+[1.036906] (-) TimerEvent: {}
+[1.138924] (-) TimerEvent: {}
+[1.243630] (-) TimerEvent: {}
+[1.344616] (-) TimerEvent: {}
+[1.447967] (-) TimerEvent: {}
+[1.549912] (-) TimerEvent: {}
+[1.650593] (-) TimerEvent: {}
+[1.756276] (-) TimerEvent: {}
+[1.857316] (-) TimerEvent: {}
+[1.958591] (-) TimerEvent: {}
+[2.059814] (-) TimerEvent: {}
+[2.169524] (-) TimerEvent: {}
+[2.273655] (-) TimerEvent: {}
+[2.378638] (-) TimerEvent: {}
+[2.480005] (-) TimerEvent: {}
+[2.581546] (-) TimerEvent: {}
+[2.682615] (-) TimerEvent: {}
+[2.784827] (-) TimerEvent: {}
+[2.893816] (-) TimerEvent: {}
+[3.000747] (-) TimerEvent: {}
+[3.104400] (-) TimerEvent: {}
+[3.209986] (-) TimerEvent: {}
+[3.315474] (-) TimerEvent: {}
+[3.418659] (-) TimerEvent: {}
+[3.525211] (-) TimerEvent: {}
+[3.630778] (-) TimerEvent: {}
+[3.734300] (-) TimerEvent: {}
+[3.815862] (cpp05_names) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jerry/ws01_plumbing/src/cpp05_names/src/demo01_names.cpp:23:47:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KSharedPrt\x1b[m\x1b[K\xe2\x80\x99 in \xe2\x80\x98\x1b[01m\x1b[Kclass rclcpp::Publisher<std_msgs::msg::String_<std::allocator<void> > >\x1b[m\x1b[K\xe2\x80\x99 does not name a type\n'}
+[3.817001] (cpp05_names) StderrLine: {'line': b'   23 |     rclcpp::Publisher<std_msgs::msg::String>::\x1b[01;31m\x1b[KSharedPrt\x1b[m\x1b[K pub_;\n'}
+[3.817123] (cpp05_names) StderrLine: {'line': b'      |                                               \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[3.823751] (cpp05_names) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jerry/ws01_plumbing/src/cpp05_names/src/demo01_names.cpp:\x1b[m\x1b[K In constructor \xe2\x80\x98\x1b[01m\x1b[KMyNode::MyNode()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[3.824247] (cpp05_names) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jerry/ws01_plumbing/src/cpp05_names/src/demo01_names.cpp:19:9:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kpub_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.824597] (cpp05_names) StderrLine: {'line': b'   19 |         \x1b[01;31m\x1b[Kpub_\x1b[m\x1b[K = this->create_publisher<std_msgs::msg::String>("/shi", 10);\n'}
+[3.825434] (cpp05_names) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[3.846546] (-) TimerEvent: {}
+[3.949521] (-) TimerEvent: {}
+[4.051316] (-) TimerEvent: {}
+[4.156033] (-) TimerEvent: {}
+[4.258571] (-) TimerEvent: {}
+[4.367423] (-) TimerEvent: {}
+[4.467796] (-) TimerEvent: {}
+[4.571474] (-) TimerEvent: {}
+[4.673070] (-) TimerEvent: {}
+[4.773651] (-) TimerEvent: {}
+[4.876325] (-) TimerEvent: {}
+[4.932920] (cpp05_names) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/demo01_names.dir/build.make:76: CMakeFiles/demo01_names.dir/src/demo01_names.cpp.o] Error 1\n'}
+[4.936816] (cpp05_names) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/demo01_names.dir/all] Error 2\n'}
+[4.937331] (cpp05_names) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[4.942387] (cpp05_names) CommandEnded: {'returncode': 2}
+[4.969854] (cpp05_names) JobEnded: {'identifier': 'cpp05_names', 'rc': 2}
+[4.980408] (-) TimerEvent: {}
+[4.981624] (-) EventReactorShutdown: {}

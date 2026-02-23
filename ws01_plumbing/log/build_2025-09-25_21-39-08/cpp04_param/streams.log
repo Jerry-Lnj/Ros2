@@ -1,0 +1,38 @@
+[0.073s] Invoking command in '/home/jerry/ws01_plumbing/build/cpp04_param': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jerry/ws01_plumbing/install/py03_action:/home/jerry/ws01_plumbing/install/py02_service:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble /usr/bin/cmake --build /home/jerry/ws01_plumbing/build/cpp04_param -- -j4 -l4
+[0.202s] [35m[1mConsolidate compiler generated dependencies of target demo00_param[0m
+[0.246s] [ 50%] [32mBuilding CXX object CMakeFiles/demo00_param.dir/src/demo00_param.cpp.o[0m
+[5.160s] [01m[K/home/jerry/ws01_plumbing/src/cpp04_param/src/demo00_param.cpp:[m[K In constructor ‘[01m[KMyparam::Myparam()[m[K’:
+[5.160s] [01m[K/home/jerry/ws01_plumbing/src/cpp04_param/src/demo00_param.cpp:21:9:[m[K [01;31m[Kerror: [m[K‘[01m[Krcpcpp[m[K’ has not been declared
+[5.160s]    21 |         [01;31m[Krcpcpp[m[K::Parameter p1("car_name","tiger");
+[5.160s]       |         [01;31m[K^~~~~~[m[K
+[5.160s] [01m[K/home/jerry/ws01_plumbing/src/cpp04_param/src/demo00_param.cpp:22:9:[m[K [01;31m[Kerror: [m[K‘[01m[Krcpcpp[m[K’ has not been declared
+[5.160s]    22 |         [01;31m[Krcpcpp[m[K::Parameter p2("height",1.68);
+[5.160s]       |         [01;31m[K^~~~~~[m[K
+[5.160s] [01m[K/home/jerry/ws01_plumbing/src/cpp04_param/src/demo00_param.cpp:23:9:[m[K [01;31m[Kerror: [m[K‘[01m[Krcpcpp[m[K’ has not been declared
+[5.160s]    23 |         [01;31m[Krcpcpp[m[K::Parameter p3("wheels",4);
+[5.160s]       |         [01;31m[K^~~~~~[m[K
+[5.168s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[5.168s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[5.168s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[5.168s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[5.168s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[5.168s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[5.168s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[5.168s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[5.168s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[5.168s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[5.168s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[5.169s]                  from [01m[K/home/jerry/ws01_plumbing/src/cpp04_param/src/demo00_param.cpp:13[m[K:
+[5.169s] [01m[K/home/jerry/ws01_plumbing/src/cpp04_param/src/demo00_param.cpp:26:58:[m[K [01;31m[Kerror: [m[K‘[01m[Kp1[m[K’ was not declared in this scope; did you mean ‘[01m[Ky1[m[K’?
+[5.169s]    26 |         RCLCPP_INFO(this->get_logger(), "car_name = %s", [01;31m[Kp1[m[K.as_string().c_str());
+[5.169s]       |                                                          [01;31m[K^~[m[K
+[5.186s] [01m[K/home/jerry/ws01_plumbing/src/cpp04_param/src/demo00_param.cpp:27:58:[m[K [01;31m[Kerror: [m[K‘[01m[Kp2[m[K’ was not declared in this scope
+[5.187s]    27 |         RCLCPP_INFO(this->get_logger(), "height = %.2f", [01;31m[Kp2[m[K.as_double());
+[5.187s]       |                                                          [01;31m[K^~[m[K
+[5.195s] [01m[K/home/jerry/ws01_plumbing/src/cpp04_param/src/demo00_param.cpp:28:57:[m[K [01;31m[Kerror: [m[K‘[01m[Kp3[m[K’ was not declared in this scope
+[5.195s]    28 |         RCLCPP_INFO(this->get_logger(), "wheels = %ld", [01;31m[Kp3[m[K.as_int());
+[5.195s]       |                                                         [01;31m[K^~[m[K
+[6.151s] gmake[2]: *** [CMakeFiles/demo00_param.dir/build.make:76: CMakeFiles/demo00_param.dir/src/demo00_param.cpp.o] Error 1
+[6.151s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/demo00_param.dir/all] Error 2
+[6.151s] gmake: *** [Makefile:146: all] Error 2
+[6.160s] Invoked command in '/home/jerry/ws01_plumbing/build/cpp04_param' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jerry/ws01_plumbing/install/py03_action:/home/jerry/ws01_plumbing/install/py02_service:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble /usr/bin/cmake --build /home/jerry/ws01_plumbing/build/cpp04_param -- -j4 -l4

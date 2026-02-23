@@ -1,0 +1,33 @@
+[0.046s] Invoking command in '/home/jerry/ws01_plumbing/build/cpp01_topic': CMAKE_PREFIX_PATH=/home/jerry/ws01_plumbing/install/base_interfaces_demo:/home/jerry/ws01_plumbing/install/cpp01_topic:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble /usr/bin/cmake --build /home/jerry/ws01_plumbing/build/cpp01_topic -- -j4 -l4
+[0.282s] [ 25%] Built target demo01_talker_str
+[0.320s] [35m[1mConsolidate compiler generated dependencies of target demo04_listener_stu[0m
+[0.354s] [ 37%] [32mBuilding CXX object CMakeFiles/demo04_listener_stu.dir/src/demo04_listener_stu.cpp.o[0m
+[15.509s] [ 50%] [32m[1mLinking CXX executable demo04_listener_stu[0m
+[16.030s] [ 50%] Built target demo04_listener_stu
+[16.060s] [35m[1mConsolidate compiler generated dependencies of target demo03_talker_stu[0m
+[16.108s] [ 75%] Built target demo03_talker_stu
+[16.184s] [100%] Built target demo02_listener_str
+[16.235s] Invoked command in '/home/jerry/ws01_plumbing/build/cpp01_topic' returned '0': CMAKE_PREFIX_PATH=/home/jerry/ws01_plumbing/install/base_interfaces_demo:/home/jerry/ws01_plumbing/install/cpp01_topic:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble /usr/bin/cmake --build /home/jerry/ws01_plumbing/build/cpp01_topic -- -j4 -l4
+[16.298s] Invoking command in '/home/jerry/ws01_plumbing/build/cpp01_topic': CMAKE_PREFIX_PATH=/home/jerry/ws01_plumbing/install/base_interfaces_demo:/home/jerry/ws01_plumbing/install/cpp01_topic:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble /usr/bin/cmake --install /home/jerry/ws01_plumbing/build/cpp01_topic
+[16.316s] -- Install configuration: ""
+[16.317s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp01_topic/lib/cpp01_topic/demo01_talker_str
+[16.318s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp01_topic/lib/cpp01_topic/demo02_listener_str
+[16.319s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp01_topic/lib/cpp01_topic/demo03_talker_stu
+[16.321s] -- Installing: /home/jerry/ws01_plumbing/install/cpp01_topic/lib/cpp01_topic/demo04_listener_stu
+[16.329s] -- Set runtime path of "/home/jerry/ws01_plumbing/install/cpp01_topic/lib/cpp01_topic/demo04_listener_stu" to ""
+[16.329s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp01_topic/share/ament_index/resource_index/package_run_dependencies/cpp01_topic
+[16.330s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp01_topic/share/ament_index/resource_index/parent_prefix_path/cpp01_topic
+[16.330s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp01_topic/share/cpp01_topic/environment/ament_prefix_path.sh
+[16.330s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp01_topic/share/cpp01_topic/environment/ament_prefix_path.dsv
+[16.330s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp01_topic/share/cpp01_topic/environment/path.sh
+[16.330s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp01_topic/share/cpp01_topic/environment/path.dsv
+[16.331s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp01_topic/share/cpp01_topic/local_setup.bash
+[16.331s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp01_topic/share/cpp01_topic/local_setup.sh
+[16.331s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp01_topic/share/cpp01_topic/local_setup.zsh
+[16.331s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp01_topic/share/cpp01_topic/local_setup.dsv
+[16.331s] -- Installing: /home/jerry/ws01_plumbing/install/cpp01_topic/share/cpp01_topic/package.dsv
+[16.332s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp01_topic/share/ament_index/resource_index/packages/cpp01_topic
+[16.333s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp01_topic/share/cpp01_topic/cmake/cpp01_topicConfig.cmake
+[16.334s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp01_topic/share/cpp01_topic/cmake/cpp01_topicConfig-version.cmake
+[16.335s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp01_topic/share/cpp01_topic/package.xml
+[16.339s] Invoked command in '/home/jerry/ws01_plumbing/build/cpp01_topic' returned '0': CMAKE_PREFIX_PATH=/home/jerry/ws01_plumbing/install/base_interfaces_demo:/home/jerry/ws01_plumbing/install/cpp01_topic:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble /usr/bin/cmake --install /home/jerry/ws01_plumbing/build/cpp01_topic

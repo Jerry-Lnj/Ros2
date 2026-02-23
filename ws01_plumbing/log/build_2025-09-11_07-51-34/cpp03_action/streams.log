@@ -1,0 +1,75 @@
+[0.059s] Invoking command in '/home/jerry/ws01_plumbing/build/cpp03_action': CMAKE_PREFIX_PATH=/home/jerry/ws01_plumbing/install/base_interfaces_demo:/home/jerry/ws01_plumbing/install/cpp02_service:/home/jerry/ws01_plumbing/install/cpp01_topic:/home/jerry/ws01_plumbing/install/py02_service:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble /usr/bin/cmake /home/jerry/ws01_plumbing/src/cpp03_action -DCMAKE_INSTALL_PREFIX=/home/jerry/ws01_plumbing/install/cpp03_action
+[0.282s] -- The C compiler identification is GNU 11.4.0
+[0.451s] -- The CXX compiler identification is GNU 11.4.0
+[0.490s] -- Detecting C compiler ABI info
+[0.701s] -- Detecting C compiler ABI info - done
+[0.720s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.724s] -- Detecting C compile features
+[0.727s] -- Detecting C compile features - done
+[0.735s] -- Detecting CXX compiler ABI info
+[0.955s] -- Detecting CXX compiler ABI info - done
+[0.971s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.971s] -- Detecting CXX compile features
+[0.976s] -- Detecting CXX compile features - done
+[0.979s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.277s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.505s] -- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)
+[1.584s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.591s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.602s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.620s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.645s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.774s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.783s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[2.098s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[2.172s] -- Found FastRTPS: /opt/ros/humble/include  
+[2.249s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.291s] -- Looking for pthread.h
+[2.489s] -- Looking for pthread.h - found
+[2.489s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[2.707s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[2.708s] -- Found Threads: TRUE  
+[2.939s] -- Found rclcpp_action: 16.0.14 (/opt/ros/humble/share/rclcpp_action/cmake)
+[3.023s] -- Found base_interfaces_demo: 0.0.0 (/home/jerry/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake)
+[3.059s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[3.213s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[3.213s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/jerry/ws01_plumbing/src/cpp03_action/include>
+[3.213s] -- Configured cppcheck exclude dirs and/or files: 
+[3.213s] -- Added test 'lint_cmake' to check CMake code style
+[3.215s] -- Added test 'uncrustify' to check C / C++ code style
+[3.215s] -- Configured uncrustify additional arguments: 
+[3.215s] -- Added test 'xmllint' to check XML markup files
+[3.217s] -- Configuring done
+[3.245s] -- Generating done
+[3.260s] -- Build files have been written to: /home/jerry/ws01_plumbing/build/cpp03_action
+[3.296s] Invoked command in '/home/jerry/ws01_plumbing/build/cpp03_action' returned '0': CMAKE_PREFIX_PATH=/home/jerry/ws01_plumbing/install/base_interfaces_demo:/home/jerry/ws01_plumbing/install/cpp02_service:/home/jerry/ws01_plumbing/install/cpp01_topic:/home/jerry/ws01_plumbing/install/py02_service:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble /usr/bin/cmake /home/jerry/ws01_plumbing/src/cpp03_action -DCMAKE_INSTALL_PREFIX=/home/jerry/ws01_plumbing/install/cpp03_action
+[3.301s] Invoking command in '/home/jerry/ws01_plumbing/build/cpp03_action': CMAKE_PREFIX_PATH=/home/jerry/ws01_plumbing/install/base_interfaces_demo:/home/jerry/ws01_plumbing/install/cpp02_service:/home/jerry/ws01_plumbing/install/cpp01_topic:/home/jerry/ws01_plumbing/install/py02_service:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble /usr/bin/cmake --build /home/jerry/ws01_plumbing/build/cpp03_action -- -j4 -l4
+[3.489s] [ 25%] [32mBuilding CXX object CMakeFiles/demo01_action_server.dir/src/demo01_action_server.cpp.o[0m
+[3.492s] [ 50%] [32mBuilding CXX object CMakeFiles/demo02_action_client.dir/src/demo02_action_client.cpp.o[0m
+[9.443s] [ 75%] [32m[1mLinking CXX executable demo02_action_client[0m
+[9.655s] [100%] [32m[1mLinking CXX executable demo01_action_server[0m
+[9.797s] [100%] Built target demo02_action_client
+[9.900s] [100%] Built target demo01_action_server
+[9.934s] Invoked command in '/home/jerry/ws01_plumbing/build/cpp03_action' returned '0': CMAKE_PREFIX_PATH=/home/jerry/ws01_plumbing/install/base_interfaces_demo:/home/jerry/ws01_plumbing/install/cpp02_service:/home/jerry/ws01_plumbing/install/cpp01_topic:/home/jerry/ws01_plumbing/install/py02_service:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble /usr/bin/cmake --build /home/jerry/ws01_plumbing/build/cpp03_action -- -j4 -l4
+[9.957s] Invoking command in '/home/jerry/ws01_plumbing/build/cpp03_action': CMAKE_PREFIX_PATH=/home/jerry/ws01_plumbing/install/base_interfaces_demo:/home/jerry/ws01_plumbing/install/cpp02_service:/home/jerry/ws01_plumbing/install/cpp01_topic:/home/jerry/ws01_plumbing/install/py02_service:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble /usr/bin/cmake --install /home/jerry/ws01_plumbing/build/cpp03_action
+[9.980s] -- Install configuration: ""
+[9.980s] -- Installing: /home/jerry/ws01_plumbing/install/cpp03_action/lib/cpp03_action/demo01_action_server
+[9.981s] -- Set runtime path of "/home/jerry/ws01_plumbing/install/cpp03_action/lib/cpp03_action/demo01_action_server" to ""
+[9.982s] -- Installing: /home/jerry/ws01_plumbing/install/cpp03_action/lib/cpp03_action/demo02_action_client
+[9.982s] -- Set runtime path of "/home/jerry/ws01_plumbing/install/cpp03_action/lib/cpp03_action/demo02_action_client" to ""
+[9.982s] -- Installing: /home/jerry/ws01_plumbing/install/cpp03_action/share/ament_index/resource_index/package_run_dependencies/cpp03_action
+[9.983s] -- Installing: /home/jerry/ws01_plumbing/install/cpp03_action/share/ament_index/resource_index/parent_prefix_path/cpp03_action
+[9.984s] -- Installing: /home/jerry/ws01_plumbing/install/cpp03_action/share/cpp03_action/environment/ament_prefix_path.sh
+[9.984s] -- Installing: /home/jerry/ws01_plumbing/install/cpp03_action/share/cpp03_action/environment/ament_prefix_path.dsv
+[9.984s] -- Installing: /home/jerry/ws01_plumbing/install/cpp03_action/share/cpp03_action/environment/path.sh
+[9.985s] -- Installing: /home/jerry/ws01_plumbing/install/cpp03_action/share/cpp03_action/environment/path.dsv
+[9.985s] -- Installing: /home/jerry/ws01_plumbing/install/cpp03_action/share/cpp03_action/local_setup.bash
+[9.986s] -- Installing: /home/jerry/ws01_plumbing/install/cpp03_action/share/cpp03_action/local_setup.sh
+[9.986s] -- Installing: /home/jerry/ws01_plumbing/install/cpp03_action/share/cpp03_action/local_setup.zsh
+[9.986s] -- Installing: /home/jerry/ws01_plumbing/install/cpp03_action/share/cpp03_action/local_setup.dsv
+[9.987s] -- Installing: /home/jerry/ws01_plumbing/install/cpp03_action/share/cpp03_action/package.dsv
+[9.987s] -- Installing: /home/jerry/ws01_plumbing/install/cpp03_action/share/ament_index/resource_index/packages/cpp03_action
+[9.987s] -- Installing: /home/jerry/ws01_plumbing/install/cpp03_action/share/cpp03_action/cmake/cpp03_actionConfig.cmake
+[9.988s] -- Installing: /home/jerry/ws01_plumbing/install/cpp03_action/share/cpp03_action/cmake/cpp03_actionConfig-version.cmake
+[9.988s] -- Installing: /home/jerry/ws01_plumbing/install/cpp03_action/share/cpp03_action/package.xml
+[9.993s] Invoked command in '/home/jerry/ws01_plumbing/build/cpp03_action' returned '0': CMAKE_PREFIX_PATH=/home/jerry/ws01_plumbing/install/base_interfaces_demo:/home/jerry/ws01_plumbing/install/cpp02_service:/home/jerry/ws01_plumbing/install/cpp01_topic:/home/jerry/ws01_plumbing/install/py02_service:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble /usr/bin/cmake --install /home/jerry/ws01_plumbing/build/cpp03_action

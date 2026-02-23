@@ -1,0 +1,11 @@
+[0.030s] Invoking command in '/home/jerry/ws01_plumbing/build/cpp04_param': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jerry/ws01_plumbing/install/py03_action:/home/jerry/ws01_plumbing/install/py02_service:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble /usr/bin/cmake --build /home/jerry/ws01_plumbing/build/cpp04_param -- -j4 -l4
+[0.174s] [35m[1mConsolidate compiler generated dependencies of target demo00_param[0m
+[0.218s] [ 50%] [32mBuilding CXX object CMakeFiles/demo00_param.dir/src/demo00_param.cpp.o[0m
+[5.136s] [01m[K/home/jerry/ws01_plumbing/src/cpp04_param/src/demo00_param.cpp:[m[K In constructor ‘[01m[KMyparam::Myparam()[m[K’:
+[5.136s] [01m[K/home/jerry/ws01_plumbing/src/cpp04_param/src/demo00_param.cpp:21:9:[m[K [01;31m[Kerror: [m[K‘[01m[Krcpcpp[m[K’ has not been declared
+[5.136s]    21 |         [01;31m[Krcpcpp[m[K::Parameter p1("car_name","tiger");
+[5.136s]       |         [01;31m[K^~~~~~[m[K
+[5.979s] gmake[2]: *** [CMakeFiles/demo00_param.dir/build.make:76: CMakeFiles/demo00_param.dir/src/demo00_param.cpp.o] Error 1
+[5.979s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/demo00_param.dir/all] Error 2
+[5.979s] gmake: *** [Makefile:146: all] Error 2
+[5.985s] Invoked command in '/home/jerry/ws01_plumbing/build/cpp04_param' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jerry/ws01_plumbing/install/py03_action:/home/jerry/ws01_plumbing/install/py02_service:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble /usr/bin/cmake --build /home/jerry/ws01_plumbing/build/cpp04_param -- -j4 -l4

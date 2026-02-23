@@ -1,0 +1,25 @@
+[0.048s] Invoking command in '/home/jerry/ws01_plumbing/build/cpp02_service': CMAKE_PREFIX_PATH=/home/jerry/ws01_plumbing/install/base_interfaces_demo:/home/jerry/ws01_plumbing/install/cpp02_service:/home/jerry/ws01_plumbing/install/cpp01_topic:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble /usr/bin/cmake --build /home/jerry/ws01_plumbing/build/cpp02_service -- -j4 -l4
+[0.158s] [35m[1mConsolidate compiler generated dependencies of target demo02_client[0m
+[0.216s] [ 75%] Built target demo01_server
+[0.216s] [100%] Built target demo02_client
+[0.240s] Invoked command in '/home/jerry/ws01_plumbing/build/cpp02_service' returned '0': CMAKE_PREFIX_PATH=/home/jerry/ws01_plumbing/install/base_interfaces_demo:/home/jerry/ws01_plumbing/install/cpp02_service:/home/jerry/ws01_plumbing/install/cpp01_topic:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble /usr/bin/cmake --build /home/jerry/ws01_plumbing/build/cpp02_service -- -j4 -l4
+[0.267s] Invoking command in '/home/jerry/ws01_plumbing/build/cpp02_service': CMAKE_PREFIX_PATH=/home/jerry/ws01_plumbing/install/base_interfaces_demo:/home/jerry/ws01_plumbing/install/cpp02_service:/home/jerry/ws01_plumbing/install/cpp01_topic:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble /usr/bin/cmake --install /home/jerry/ws01_plumbing/build/cpp02_service
+[0.290s] -- Install configuration: ""
+[0.292s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp02_service/lib/cpp02_service/demo01_server
+[0.292s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp02_service/lib/cpp02_service/demo02_client
+[0.292s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp02_service/share/ament_index/resource_index/package_run_dependencies/cpp02_service
+[0.292s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp02_service/share/ament_index/resource_index/parent_prefix_path/cpp02_service
+[0.292s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp02_service/share/cpp02_service/environment/ament_prefix_path.sh
+[0.292s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp02_service/share/cpp02_service/environment/ament_prefix_path.dsv
+[0.292s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp02_service/share/cpp02_service/environment/path.sh
+[0.292s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp02_service/share/cpp02_service/environment/path.dsv
+[0.292s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp02_service/share/cpp02_service/local_setup.bash
+[0.293s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp02_service/share/cpp02_service/local_setup.sh
+[0.298s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp02_service/share/cpp02_service/local_setup.zsh
+[0.299s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp02_service/share/cpp02_service/local_setup.dsv
+[0.300s] -- Installing: /home/jerry/ws01_plumbing/install/cpp02_service/share/cpp02_service/package.dsv
+[0.300s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp02_service/share/ament_index/resource_index/packages/cpp02_service
+[0.301s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp02_service/share/cpp02_service/cmake/cpp02_serviceConfig.cmake
+[0.301s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp02_service/share/cpp02_service/cmake/cpp02_serviceConfig-version.cmake
+[0.302s] -- Up-to-date: /home/jerry/ws01_plumbing/install/cpp02_service/share/cpp02_service/package.xml
+[0.310s] Invoked command in '/home/jerry/ws01_plumbing/build/cpp02_service' returned '0': CMAKE_PREFIX_PATH=/home/jerry/ws01_plumbing/install/base_interfaces_demo:/home/jerry/ws01_plumbing/install/cpp02_service:/home/jerry/ws01_plumbing/install/cpp01_topic:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble /usr/bin/cmake --install /home/jerry/ws01_plumbing/build/cpp02_service

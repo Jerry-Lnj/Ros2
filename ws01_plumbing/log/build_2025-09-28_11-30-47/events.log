@@ -1,0 +1,11 @@
+[0.000000] (-) TimerEvent: {}
+[0.002552] (-) JobUnselected: {'identifier': 'base_interfaces_demo'}
+[0.002936] (-) JobUnselected: {'identifier': 'cpp01_topic'}
+[0.003005] (-) JobUnselected: {'identifier': 'cpp02_service'}
+[0.003073] (-) JobUnselected: {'identifier': 'cpp03_action'}
+[0.003154] (-) JobUnselected: {'identifier': 'cpp04_param'}
+[0.003228] (-) JobUnselected: {'identifier': 'py01_topic'}
+[0.003305] (-) JobUnselected: {'identifier': 'py02_service'}
+[0.003373] (-) JobUnselected: {'identifier': 'py03_action'}
+[0.003436] (-) JobUnselected: {'identifier': 'py04_param'}
+[0.004051] (-) EventReactorShutdown: {}

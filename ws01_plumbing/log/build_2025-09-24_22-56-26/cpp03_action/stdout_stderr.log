@@ -1,0 +1,21 @@
+[35m[1mConsolidate compiler generated dependencies of target demo02_action_client[0m
+[ 50%] Built target demo01_action_server
+[ 75%] [32mBuilding CXX object CMakeFiles/demo02_action_client.dir/src/demo02_action_client.cpp.o[0m
+[01m[K/home/jerry/ws01_plumbing/src/cpp03_action/src/demo02_action_client.cpp:[m[K In member function ‘[01m[Kvoid ProgressActionClient::goal_response_callback(rclcpp_action::ClientGoalHandle<base_interfaces_demo::action::Progress>::SharedPtr)[m[K’:
+[01m[K/home/jerry/ws01_plumbing/src/cpp03_action/src/demo02_action_client.cpp:72:9:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[K}[m[K’ token
+   72 |         [01;31m[K}[m[K
+      |         [01;31m[K^[m[K
+[01m[K/home/jerry/ws01_plumbing/src/cpp03_action/src/demo02_action_client.cpp:[m[K In member function ‘[01m[Kvoid ProgressActionClient::feedback_callback(rclcpp_action::ClientGoalHandle<base_interfaces_demo::action::Progress>::SharedPtr, std::shared_ptr<const base_interfaces_demo::action::Progress_Feedback_<std::allocator<void> > >)[m[K’:
+[01m[K/home/jerry/ws01_plumbing/src/cpp03_action/src/demo02_action_client.cpp:80:81:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal_handle[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   80 |     void feedback_callback([01;35m[Krclcpp_action::ClientGoalHandle<Progress>::SharedPtr goal_handle[m[K, const std::shared_ptr<const Progress::Feedback> feedback){
+      |                            [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+[01m[K/home/jerry/ws01_plumbing/src/cpp03_action/src/demo02_action_client.cpp:80:142:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kfeedback[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   80 |     void feedback_callback(rclcpp_action::ClientGoalHandle<Progress>::SharedPtr goal_handle, [01;35m[Kconst std::shared_ptr<const Progress::Feedback> feedback[m[K){
+      |                                                                                              [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+[01m[K/home/jerry/ws01_plumbing/src/cpp03_action/src/demo02_action_client.cpp:[m[K In member function ‘[01m[Kvoid ProgressActionClient::result_callback(const rclcpp_action::ClientGoalHandle<base_interfaces_demo::action::Progress>::WrappedResult&)[m[K’:
+[01m[K/home/jerry/ws01_plumbing/src/cpp03_action/src/demo02_action_client.cpp:87:91:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kresult[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   87 |     void result_callback([01;35m[Kconst rclcpp_action::ClientGoalHandle<Progress>::WrappedResult & result[m[K){
+      |                          [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~[m[K
+gmake[2]: *** [CMakeFiles/demo02_action_client.dir/build.make:76: CMakeFiles/demo02_action_client.dir/src/demo02_action_client.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/demo02_action_client.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

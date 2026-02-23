@@ -1,0 +1,3 @@
+[ 25%] Built target demo01_talker_str
+[35m[1mConsolidate compiler generated dependencies of target demo04_listener_stu[0m
+[ 37%] [32mBuilding CXX object CMakeFiles/demo04_listener_stu.dir/src/demo04_listener_stu.cpp.o[0m

@@ -1,0 +1,103 @@
+[0.000000] (-) TimerEvent: {}
+[0.015142] (-) JobUnselected: {'identifier': 'base_interfaces_demo'}
+[0.015293] (-) JobUnselected: {'identifier': 'cpp01_topic'}
+[0.015397] (-) JobUnselected: {'identifier': 'cpp02_service'}
+[0.015431] (-) JobUnselected: {'identifier': 'py01_topic'}
+[0.015455] (-) JobUnselected: {'identifier': 'py02_service'}
+[0.015478] (-) JobUnselected: {'identifier': 'py03_action'}
+[0.015506] (cpp03_action) JobQueued: {'identifier': 'cpp03_action', 'dependencies': OrderedDict([('base_interfaces_demo', '/home/jerry/ws01_plumbing/install/base_interfaces_demo')])}
+[0.015542] (cpp03_action) JobStarted: {'identifier': 'cpp03_action'}
+[0.049456] (cpp03_action) JobProgress: {'identifier': 'cpp03_action', 'progress': 'cmake'}
+[0.052565] (cpp03_action) JobProgress: {'identifier': 'cpp03_action', 'progress': 'build'}
+[0.054753] (cpp03_action) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/jerry/ws01_plumbing/build/cpp03_action', '--', '-j4', '-l4'], 'cwd': '/home/jerry/ws01_plumbing/build/cpp03_action', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:en'), ('USER', 'jerry'), ('LC_TIME', 'en_US.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/jerry/ws01_plumbing/install/base_interfaces_demo/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/jerry'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.103.1'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'en_US.UTF-8'), ('MANAGERPID', '2526'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '2679'), ('BUNDLED_DEBUGPY_PATH', '/home/jerry/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/libs/debugpy'), ('IM_CONFIG_CHECK_ENV', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '4586'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/jerry/ws01_plumbing/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'jerry'), ('JOURNAL_STREAM', '8:14364'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'jerry'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/jerry/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/scripts/noConfigScripts'), ('SESSION_MANAGER', 'local/jerry-VirtualBox:@/tmp/.ICE-unix/2650,unix/jerry-VirtualBox:/tmp/.ICE-unix/2650'), ('INVOCATION_ID', 'e08c4e39abda482dbf06cbaa205b51f5'), ('PAPERSIZE', 'letter'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_US.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/jerry/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-14a205a3fdfb5e59.txt'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'en_US.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.WR3SC3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/jerry/ws01_plumbing/install/cpp03_action:/home/jerry/ws01_plumbing/install/py02_service:/home/jerry/ws01_plumbing/install/py01_topic:/home/jerry/ws01_plumbing/install/cpp02_service:/home/jerry/ws01_plumbing/install/cpp01_topic:/home/jerry/ws01_plumbing/install/base_interfaces_demo:/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_US.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_US.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'en_US.UTF-8'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/jerry/ws01_plumbing/build/cpp03_action'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CLUTTER_IM_MODULE', 'fcitx'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/jerry/ws01_plumbing/install/py02_service/lib/python3.10/site-packages:/home/jerry/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages:/home/jerry/ws01_plumbing/install/base_interfaces_demo/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_US.UTF-8'), ('LC_PAPER', 'en_US.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/jerry/ws01_plumbing/install/base_interfaces_demo:/home/jerry/ws01_plumbing/install/cpp03_action:/home/jerry/ws01_plumbing/install/cpp02_service:/home/jerry/ws01_plumbing/install/cpp01_topic:/home/jerry/ws01_plumbing/install/py02_service:/home/jerry/ws01_plumbing/install/py01_topic:/opt/ros/humble')]), 'shell': False}
+[0.110624] (-) TimerEvent: {}
+[0.220152] (-) TimerEvent: {}
+[0.256595] (cpp03_action) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target demo01_action_server\x1b[0m\n'}
+[0.316019] (cpp03_action) StdoutLine: {'line': b'[ 50%] Built target demo02_action_client\n'}
+[0.316512] (cpp03_action) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/demo01_action_server.dir/src/demo01_action_server.cpp.o\x1b[0m\n'}
+[0.331094] (-) TimerEvent: {}
+[0.440044] (-) TimerEvent: {}
+[0.556385] (-) TimerEvent: {}
+[0.660217] (-) TimerEvent: {}
+[0.771137] (-) TimerEvent: {}
+[0.872723] (-) TimerEvent: {}
+[0.981925] (-) TimerEvent: {}
+[1.091233] (-) TimerEvent: {}
+[1.192463] (-) TimerEvent: {}
+[1.293685] (-) TimerEvent: {}
+[1.403647] (-) TimerEvent: {}
+[1.506413] (-) TimerEvent: {}
+[1.613718] (-) TimerEvent: {}
+[1.725573] (-) TimerEvent: {}
+[1.835395] (-) TimerEvent: {}
+[1.948036] (-) TimerEvent: {}
+[2.055727] (-) TimerEvent: {}
+[2.169510] (-) TimerEvent: {}
+[2.276437] (-) TimerEvent: {}
+[2.377345] (-) TimerEvent: {}
+[2.488530] (-) TimerEvent: {}
+[2.599213] (-) TimerEvent: {}
+[2.717309] (-) TimerEvent: {}
+[2.818129] (-) TimerEvent: {}
+[2.919730] (-) TimerEvent: {}
+[3.030297] (-) TimerEvent: {}
+[3.139065] (-) TimerEvent: {}
+[3.249388] (-) TimerEvent: {}
+[3.366227] (-) TimerEvent: {}
+[3.470959] (-) TimerEvent: {}
+[3.582874] (-) TimerEvent: {}
+[3.697592] (-) TimerEvent: {}
+[3.815481] (-) TimerEvent: {}
+[3.921937] (-) TimerEvent: {}
+[4.024297] (-) TimerEvent: {}
+[4.127022] (-) TimerEvent: {}
+[4.235482] (-) TimerEvent: {}
+[4.343118] (-) TimerEvent: {}
+[4.451868] (-) TimerEvent: {}
+[4.554697] (-) TimerEvent: {}
+[4.655808] (-) TimerEvent: {}
+[4.762967] (-) TimerEvent: {}
+[4.866151] (-) TimerEvent: {}
+[4.972304] (-) TimerEvent: {}
+[5.100647] (-) TimerEvent: {}
+[5.209780] (-) TimerEvent: {}
+[5.314473] (-) TimerEvent: {}
+[5.415736] (-) TimerEvent: {}
+[5.533435] (-) TimerEvent: {}
+[5.643428] (-) TimerEvent: {}
+[5.745418] (-) TimerEvent: {}
+[5.833782] (cpp03_action) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jerry/ws01_plumbing/src/cpp03_action/src/demo01_action_server.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid ProgressActionServer::execute(std::shared_ptr<rclcpp_action::ServerGoalHandle<base_interfaces_demo::action::Progress> >)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[5.834046] (cpp03_action) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jerry/ws01_plumbing/src/cpp03_action/src/demo01_action_server.cpp:88:36:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno matching function for call to \xe2\x80\x98\x1b[01m\x1b[Krclcpp_action::ServerGoalHandle<base_interfaces_demo::action::Progress>::publish_feedback()\x1b[m\x1b[K\xe2\x80\x99\n'}
+[5.834186] (cpp03_action) StderrLine: {'line': b'   88 |       \x1b[01;31m\x1b[Kint num = goal_handle->get_goal\x1b[m\x1b[K()->num;\n'}
+[5.834773] (cpp03_action) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~\x1b[m\x1b[K\n'}
+[5.838171] (cpp03_action) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp_action/rclcpp_action/server.hpp:35\x1b[m\x1b[K,\n'}
+[5.838841] (cpp03_action) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp_action/rclcpp_action/create_server.hpp:29\x1b[m\x1b[K,\n'}
+[5.839710] (cpp03_action) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp_action/rclcpp_action/rclcpp_action.hpp:39\x1b[m\x1b[K,\n'}
+[5.840464] (cpp03_action) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jerry/ws01_plumbing/src/cpp03_action/src/demo01_action_server.cpp:23\x1b[m\x1b[K:\n'}
+[5.840875] (cpp03_action) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp_action/rclcpp_action/server_goal_handle.hpp:149:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Kvoid rclcpp_action::ServerGoalHandle<ActionT>::publish_feedback(std::shared_ptr<typename ActionT::Feedback>) [with ActionT = base_interfaces_demo::action::Progress; typename ActionT::Feedback = base_interfaces_demo::action::Progress_Feedback_<std::allocator<void> >]\x1b[m\x1b[K\xe2\x80\x99\n'}
+[5.841337] (cpp03_action) StderrLine: {'line': b'  149 |   \x1b[01;36m\x1b[Kpublish_feedback\x1b[m\x1b[K(std::shared_ptr<typename ActionT::Feedback> feedback_msg)\n'}
+[5.841570] (cpp03_action) StderrLine: {'line': b'      |   \x1b[01;36m\x1b[K^~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.841808] (cpp03_action) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp_action/rclcpp_action/server_goal_handle.hpp:149:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  candidate expects 1 argument, 0 provided\n'}
+[5.848069] (-) TimerEvent: {}
+[5.860937] (cpp03_action) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jerry/ws01_plumbing/src/cpp03_action/src/demo01_action_server.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid ProgressActionServer::handle_accepted(std::shared_ptr<rclcpp_action::ServerGoalHandle<base_interfaces_demo::action::Progress> >)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[5.861440] (cpp03_action) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jerry/ws01_plumbing/src/cpp03_action/src/demo01_action_server.cpp:94:80:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kstd::_Bind_helper<false, void (ProgressActionServer::*)(std::shared_ptr<rclcpp_action::ServerGoalHandle<base_interfaces_demo::action::Progress> >), ProgressActionServer*, std::shared_ptr<rclcpp_action::ServerGoalHandle<base_interfaces_demo::action::Progress> >&>::type\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Kdetach\x1b[m\x1b[K\xe2\x80\x99\n'}
+[5.861815] (cpp03_action) StderrLine: {'line': b'   94 |         sum += i;\n'}
+[5.862023] (cpp03_action) StderrLine: {'line': b'      |                                                                                \x1b[01;31m\x1b[K^\x1b[m\x1b[K     \n'}
+[5.959642] (-) TimerEvent: {}
+[6.066032] (-) TimerEvent: {}
+[6.178071] (-) TimerEvent: {}
+[6.286617] (-) TimerEvent: {}
+[6.396194] (-) TimerEvent: {}
+[6.507150] (-) TimerEvent: {}
+[6.614739] (-) TimerEvent: {}
+[6.726016] (-) TimerEvent: {}
+[6.835377] (-) TimerEvent: {}
+[6.937273] (-) TimerEvent: {}
+[7.048536] (-) TimerEvent: {}
+[7.161086] (-) TimerEvent: {}
+[7.186480] (cpp03_action) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/demo01_action_server.dir/build.make:76: CMakeFiles/demo01_action_server.dir/src/demo01_action_server.cpp.o] Error 1\n'}
+[7.188377] (cpp03_action) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/demo01_action_server.dir/all] Error 2\n'}
+[7.192581] (cpp03_action) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[7.210862] (cpp03_action) CommandEnded: {'returncode': 2}
+[7.225724] (cpp03_action) JobEnded: {'identifier': 'cpp03_action', 'rc': 2}
+[7.243059] (-) EventReactorShutdown: {}

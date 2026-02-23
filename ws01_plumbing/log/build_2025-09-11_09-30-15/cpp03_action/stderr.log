@@ -1,0 +1,13 @@
+[01m[K/home/jerry/ws01_plumbing/src/cpp03_action/src/demo01_action_server.cpp:[m[K In member function ‘[01m[Kvoid ProgressActionServer::handle_accepted(std::shared_ptr<rclcpp_action::ServerGoalHandle<base_interfaces_demo::action::Progress> >)[m[K’:
+[01m[K/home/jerry/ws01_plumbing/src/cpp03_action/src/demo01_action_server.cpp:113:18:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K([m[K’ token
+  113 |       std::thread[01;31m[K([m[Kstd::bind(&ProgressActionServer::execute, this, goal_handle)::detach());
+      |                  [01;31m[K^[m[K
+[01m[K/home/jerry/ws01_plumbing/src/cpp03_action/src/demo01_action_server.cpp:113:79:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K::[m[K’ token
+  113 |       std::thread(std::bind(&ProgressActionServer::execute, this, goal_handle)[01;31m[K::[m[Kdetach());
+      |                                                                               [01;31m[K^~[m[K
+[01m[K/home/jerry/ws01_plumbing/src/cpp03_action/src/demo01_action_server.cpp:113:18:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  113 |       std::thread[01;36m[K([m[Kstd::bind(&ProgressActionServer::execute, this, goal_handle)::detach());
+      |                  [01;36m[K^[m[K
+gmake[2]: *** [CMakeFiles/demo01_action_server.dir/build.make:76: CMakeFiles/demo01_action_server.dir/src/demo01_action_server.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/demo01_action_server.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

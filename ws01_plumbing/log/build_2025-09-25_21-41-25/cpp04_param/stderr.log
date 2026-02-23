@@ -1,0 +1,7 @@
+[01m[K/home/jerry/ws01_plumbing/src/cpp04_param/src/demo00_param.cpp:[m[K In constructor ‘[01m[KMyparam::Myparam()[m[K’:
+[01m[K/home/jerry/ws01_plumbing/src/cpp04_param/src/demo00_param.cpp:21:9:[m[K [01;31m[Kerror: [m[K‘[01m[Krcpcpp[m[K’ has not been declared
+   21 |         [01;31m[Krcpcpp[m[K::Parameter p1("car_name","tiger");
+      |         [01;31m[K^~~~~~[m[K
+gmake[2]: *** [CMakeFiles/demo00_param.dir/build.make:76: CMakeFiles/demo00_param.dir/src/demo00_param.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/demo00_param.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2
